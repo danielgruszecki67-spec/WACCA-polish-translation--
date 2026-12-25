@@ -17,5 +17,5 @@ once the steps above are done:
 2. point WTT to your "Mercury\Content\Message" folder
 3. enable overwrite mode
 4. select bi (bulk import)
-5. point WTT to your font files
-6. done
+5. point WTT to your .toml files
+7. done
