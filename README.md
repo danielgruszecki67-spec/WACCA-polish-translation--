@@ -2,7 +2,7 @@
 
 a polish translation for WACCA
 
-keep in mind thatths repo is in testing and not all files are not translated yet
+keep in mind that this repo is in testing and not all files are not translated yet
 
 step-by-step setup
 
