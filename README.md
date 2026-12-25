@@ -12,7 +12,7 @@ extract them into a folder
 for the font files:
 1. backup your OG font files in "DRIVE LETTER:\your\path\to\WindowsNoEditor\Mercury\Content\UI\Font" if you need to restore
 2. go to your font files
-3. replace the OG font files (remember to backup your OGs)
+3. replace the OG font files to polish ready ones (remember to backup your OGs)
 
 once the steps above are done:
 1. get WTT ready
