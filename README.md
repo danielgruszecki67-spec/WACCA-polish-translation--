@@ -1,3 +1,21 @@
 # WACCA-polish-translation--
 
 a polish translation for WACCA
+
+step-by-step setup
+
+for the .toml files:
+extract them into a folder
+
+for the font files:
+1. backup your OG font files in "DRIVE LETTER:\...\...\...\WindowsNoEditor\Mercury\Content\UI\Font" if you need to restore
+2. go to your font files
+3. replace the OG font files (remember to backup your OGs)
+
+once the steps above are done:
+1. get WTT ready
+2. point WTT to your "Mercury\Content\Message" folder
+3. enable overwrite mode
+4. select bi (bulk import)
+5. point WTT to your font files
+6. done
