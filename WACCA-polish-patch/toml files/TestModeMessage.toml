@@ -1,0 +1,1386 @@
+[GUID_01]
+JapaneseMessage = """PRESS SERVICE BUTTON TO SELECT
+PRESS TEST BUTTON TO DECIDE"""
+EnglishMessageUSA = false
+KoreanMessage = false
+
+[GUID_02]
+JapaneseMessage = "PRESS TEST BUTTON TO NEXT"
+EnglishMessageUSA = false
+KoreanMessage = false
+
+[GUID_03]
+JapaneseMessage = "PRESS TEST BUTTON TO RETURN"
+EnglishMessageUSA = false
+KoreanMessage = false
+
+[GUID_04]
+JapaneseMessage = "PRESS SERVICE BUTTON TO SELECT"
+EnglishMessageUSA = false
+KoreanMessage = false
+
+[GUID_05]
+JapaneseMessage = """PRESS SERVICE BUTTON TO NEXT
+PRESS TEST BUTTON TO RETURN"""
+EnglishMessageUSA = false
+KoreanMessage = false
+
+[GUID_06]
+JapaneseMessage = """PLEASE PRESS TEST AND
+SERVICE BUTTON TO RETURN"""
+EnglishMessageUSA = false
+KoreanMessage = false
+
+[GUID_07]
+JapaneseMessage = "PLEASE WAIT A MOMENT"
+EnglishMessageUSA = false
+KoreanMessage = false
+
+[GUID_08]
+JapaneseMessage = """PRESS SERVICE TO SELECT
+PRESS TEST TO DECIDE"""
+EnglishMessageUSA = false
+KoreanMessage = false
+
+[GUID_09]
+JapaneseMessage = """PRESS SERVICE TO SELECT OR COUNT UP
+PRESS TEST TO DECIDE OR 
+GO TO NEXT DIGIT"""
+EnglishMessageUSA = false
+KoreanMessage = false
+
+[GUID_NONE]
+JapaneseMessage = " "
+EnglishMessageUSA = false
+KoreanMessage = false
+
+[ON]
+JapaneseMessage = "ON"
+EnglishMessageUSA = false
+KoreanMessage = false
+
+[OFF]
+JapaneseMessage = "OFF"
+EnglishMessageUSA = false
+KoreanMessage = false
+
+[LEFT]
+JapaneseMessage = "LEFT"
+EnglishMessageUSA = false
+KoreanMessage = false
+
+[RIGHT]
+JapaneseMessage = "RIGHT"
+EnglishMessageUSA = false
+KoreanMessage = false
+
+[EXIST]
+JapaneseMessage = "EXIST"
+EnglishMessageUSA = false
+KoreanMessage = false
+
+[NOT_EXIST]
+JapaneseMessage = "NONE"
+EnglishMessageUSA = false
+KoreanMessage = false
+
+[VALID]
+JapaneseMessage = "VALID"
+EnglishMessageUSA = false
+KoreanMessage = false
+
+[INVALID]
+JapaneseMessage = "INVALID"
+EnglishMessageUSA = false
+KoreanMessage = false
+
+[SUCCESS]
+JapaneseMessage = "SUCCESS"
+EnglishMessageUSA = false
+KoreanMessage = false
+
+[FAILURE]
+JapaneseMessage = "FAILURE"
+EnglishMessageUSA = false
+KoreanMessage = false
+
+[YES]
+JapaneseMessage = "YES"
+EnglishMessageUSA = false
+KoreanMessage = false
+
+[NO]
+JapaneseMessage = "NO"
+EnglishMessageUSA = false
+KoreanMessage = false
+
+[OK]
+JapaneseMessage = "OK"
+EnglishMessageUSA = false
+KoreanMessage = false
+
+[CANCEL]
+JapaneseMessage = "CANCEL"
+EnglishMessageUSA = false
+KoreanMessage = false
+
+[RETURN]
+JapaneseMessage = "RETURN"
+EnglishMessageUSA = false
+KoreanMessage = false
+
+[UNDECIDED]
+JapaneseMessage = "---"
+EnglishMessageUSA = false
+KoreanMessage = false
+
+[RED]
+JapaneseMessage = "RED"
+EnglishMessageUSA = false
+KoreanMessage = false
+
+[GREEN]
+JapaneseMessage = "GREEN"
+EnglishMessageUSA = false
+KoreanMessage = false
+
+[BLUE]
+JapaneseMessage = "BLUE"
+EnglishMessageUSA = false
+KoreanMessage = false
+
+[WHITE]
+JapaneseMessage = "WHITE"
+EnglishMessageUSA = false
+KoreanMessage = false
+
+[BLACK]
+JapaneseMessage = "BLACK"
+EnglishMessageUSA = false
+KoreanMessage = false
+
+[RAINBOW]
+JapaneseMessage = "RAINBOW"
+EnglishMessageUSA = false
+KoreanMessage = false
+
+[MONDAY]
+JapaneseMessage = "MONDAY"
+EnglishMessageUSA = false
+KoreanMessage = false
+
+[TUESDAY]
+JapaneseMessage = "TUESDAY"
+EnglishMessageUSA = false
+KoreanMessage = false
+
+[WEDNESDAY]
+JapaneseMessage = "WEDNESDAY"
+EnglishMessageUSA = false
+KoreanMessage = false
+
+[THURSDAY]
+JapaneseMessage = "THURSDAY"
+EnglishMessageUSA = false
+KoreanMessage = false
+
+[FRIDAY]
+JapaneseMessage = "FRIDAY"
+EnglishMessageUSA = false
+KoreanMessage = false
+
+[SATURDAY]
+JapaneseMessage = "SATURDAY"
+EnglishMessageUSA = false
+KoreanMessage = false
+
+[SUNDAY]
+JapaneseMessage = "SUNDAY"
+EnglishMessageUSA = false
+KoreanMessage = false
+
+[O_CLOCK]
+JapaneseMessage = " O'CLOCK"
+EnglishMessageUSA = false
+KoreanMessage = false
+
+[TIMES]
+JapaneseMessage = " TIMES"
+EnglishMessageUSA = false
+KoreanMessage = false
+
+[PERCENT]
+JapaneseMessage = " ％"
+EnglishMessageUSA = false
+KoreanMessage = false
+
+[NORMAL]
+JapaneseMessage = "NORMAL"
+EnglishMessageUSA = false
+KoreanMessage = false
+
+[REVERSE]
+JapaneseMessage = "REVERSE"
+EnglishMessageUSA = false
+KoreanMessage = false
+
+[PASSWORD_REQUIRED]
+JapaneseMessage = "[PW REQUIRED]"
+EnglishMessageUSA = false
+KoreanMessage = false
+
+[HIDDEN]
+JapaneseMessage = "*"
+EnglishMessageUSA = false
+KoreanMessage = false
+
+[BLOCK]
+JapaneseMessage = "■"
+EnglishMessageUSA = false
+KoreanMessage = false
+
+[TEST_MENU_TITLE]
+JapaneseMessage = "TEST MENU"
+EnglishMessageUSA = false
+KoreanMessage = false
+
+[TEST_MENU_DATE]
+JapaneseMessage = "<YEAR>/<MONTH>/<DAY> <HOUR>:<MINUTE>:<SECOND>"
+EnglishMessageUSA = false
+KoreanMessage = false
+
+[TEST_MENU_VERSION]
+JapaneseMessage = "Version : <FULL_VERSION>"
+EnglishMessageUSA = false
+KoreanMessage = false
+
+[SOUND_TITLE]
+JapaneseMessage = "TEST OF SOUND・SPEAKER"
+EnglishMessageUSA = false
+KoreanMessage = false
+
+[SOUND_SAMPLE_BGM]
+JapaneseMessage = "REPLAY BGM SAMPLE"
+EnglishMessageUSA = false
+KoreanMessage = false
+
+[SOUND_SAMPLE_SE]
+JapaneseMessage = "REPLAY SE SAMPLE"
+EnglishMessageUSA = false
+KoreanMessage = false
+
+[SOUND_SAMPLE_VOICE]
+JapaneseMessage = "REPLAY VOICE SAMPLE"
+EnglishMessageUSA = false
+KoreanMessage = false
+
+[SOUND_SPEAKER_VOLUME]
+JapaneseMessage = "SPEAKER VOLUME"
+EnglishMessageUSA = false
+KoreanMessage = false
+
+[SOUND_HEADPHONE_VOLUME]
+JapaneseMessage = "HEADPHONE VOLUME"
+EnglishMessageUSA = false
+KoreanMessage = false
+
+[SOUND_BGM_VOLUME]
+JapaneseMessage = "BGM VOLUME"
+EnglishMessageUSA = false
+KoreanMessage = false
+
+[SOUND_SE_VOLUME]
+JapaneseMessage = "SE VOLUME"
+EnglishMessageUSA = false
+KoreanMessage = false
+
+[SOUND_VOICE_VOLUME]
+JapaneseMessage = "VOICE VOLUME"
+EnglishMessageUSA = false
+KoreanMessage = false
+
+[SOUND_DEMO_VOLUME]
+JapaneseMessage = "TITLE DEMO VOLUME"
+EnglishMessageUSA = false
+KoreanMessage = false
+
+[SOUND_SIDE_BOTH]
+JapaneseMessage = "LEFT + RIGHT"
+EnglishMessageUSA = false
+KoreanMessage = false
+
+[SOUND_SIDE_LEFT]
+JapaneseMessage = "LEFT ONLY"
+EnglishMessageUSA = false
+KoreanMessage = false
+
+[SOUND_SIDE_RIGHT]
+JapaneseMessage = "RIGHT ONLY"
+EnglishMessageUSA = false
+KoreanMessage = false
+
+[SOUND_SAMPLE_SE_01]
+JapaneseMessage = "SAMPLE SE 01"
+EnglishMessageUSA = false
+KoreanMessage = false
+
+[SOUND_SAMPLE_SE_02]
+JapaneseMessage = "SAMPLE SE 02"
+EnglishMessageUSA = false
+KoreanMessage = false
+
+[SOUND_SAMPLE_SE_03]
+JapaneseMessage = "SAMPLE SE 03"
+EnglishMessageUSA = false
+KoreanMessage = false
+
+[SOUND_SAMPLE_VOICE_01]
+JapaneseMessage = "SAMPLE VOICE 01"
+EnglishMessageUSA = false
+KoreanMessage = false
+
+[SOUND_SAMPLE_VOICE_02]
+JapaneseMessage = "SAMPLE VOICE 02"
+EnglishMessageUSA = false
+KoreanMessage = false
+
+[SOUND_SAMPLE_VOICE_03]
+JapaneseMessage = "SAMPLE VOICE 03"
+EnglishMessageUSA = false
+KoreanMessage = false
+
+[INPUT_TITLE]
+JapaneseMessage = "TEST OF INPUT MACHINE"
+EnglishMessageUSA = false
+KoreanMessage = false
+
+[INPUT_TEST_BUTTON]
+JapaneseMessage = "TEST BUTTON"
+EnglishMessageUSA = false
+KoreanMessage = false
+
+[INPUT_SERVICE_BUTTON]
+JapaneseMessage = "SERVICE BUTTON"
+EnglishMessageUSA = false
+KoreanMessage = false
+
+[INPUT_UP_BUTTON]
+JapaneseMessage = "VOLUME (UP)"
+EnglishMessageUSA = false
+KoreanMessage = false
+
+[INPUT_DOWN_BUTTON]
+JapaneseMessage = "VOLUME (DOWN)"
+EnglishMessageUSA = false
+KoreanMessage = false
+
+[OUTPUT_TITLE]
+JapaneseMessage = "TEST OF OUTPUT MACHINE"
+EnglishMessageUSA = false
+KoreanMessage = false
+
+[OUTPUT_COIN_BLOCKER]
+JapaneseMessage = "COIN BLOCKER STATUS"
+EnglishMessageUSA = false
+KoreanMessage = false
+
+[OUTPUT_TOUCH_LED_TITLE]
+JapaneseMessage = "<WACCA CONSOLE LED>"
+EnglishMessageUSA = false
+KoreanMessage = false
+
+[OUTPUT_TOUCH_LED_ALL]
+JapaneseMessage = "ALL LIGHTING"
+EnglishMessageUSA = false
+KoreanMessage = false
+
+[OUTPUT_TOUCH_LED_RING]
+JapaneseMessage = "ROUND LIGHTING"
+EnglishMessageUSA = false
+KoreanMessage = false
+
+[OUTPUT_TOUCH_LED_PART]
+JapaneseMessage = "LIGHTING SEPARATELY"
+EnglishMessageUSA = false
+KoreanMessage = false
+
+[OUTPUT_FRONT_LED_TITLE]
+JapaneseMessage = "<CONTROL PANEL LED>"
+EnglishMessageUSA = false
+KoreanMessage = false
+
+[OUTPUT_FRONT_LED_TEST]
+JapaneseMessage = "LIGHTING"
+EnglishMessageUSA = false
+KoreanMessage = false
+
+[OUTPUT_AIME_LED_TITLE]
+JapaneseMessage = "<AIME READER LED>"
+EnglishMessageUSA = false
+KoreanMessage = false
+
+[OUTPUT_AIME_LED_TEST]
+JapaneseMessage = "LIGHTING"
+EnglishMessageUSA = false
+KoreanMessage = false
+
+[OUTPUT_COIN_BLOCKER_OPEN]
+JapaneseMessage = "OPEN"
+EnglishMessageUSA = false
+KoreanMessage = false
+
+[OUTPUT_COIN_BLOCKER_CLOSE]
+JapaneseMessage = "CLOSE"
+EnglishMessageUSA = false
+KoreanMessage = false
+
+[OUTPUT_LED_AUTO]
+JapaneseMessage = "AUTO PLAY"
+EnglishMessageUSA = false
+KoreanMessage = false
+
+[OUTPUT_LED_STOP]
+JapaneseMessage = "STOP"
+EnglishMessageUSA = false
+KoreanMessage = false
+
+[OUTPUT_LED_BACK]
+JapaneseMessage = "AUTO REWIND"
+EnglishMessageUSA = false
+KoreanMessage = false
+
+[TOUCH_CONNECTION_TITLE]
+JapaneseMessage = "CONNECTION TEST OF TOUCH DEVICE"
+EnglishMessageUSA = false
+KoreanMessage = false
+
+[TOUCH_CONNECTION_RECONNECTION]
+JapaneseMessage = "RECONNECT TOUCH DEVICE"
+EnglishMessageUSA = false
+KoreanMessage = false
+
+[TOUCH_CONNECTION_UNIT_NUM]
+JapaneseMessage = "UNIT ID"
+EnglishMessageUSA = false
+KoreanMessage = false
+
+[TOUCH_CONNECTION_GOOD]
+JapaneseMessage = "GOOD"
+EnglishMessageUSA = false
+KoreanMessage = false
+
+[TOUCH_CONNECTION_BAD]
+JapaneseMessage = "BAD"
+EnglishMessageUSA = false
+KoreanMessage = false
+
+[CREDIT_LOG_TITLE]
+JapaneseMessage = "CREDIT LOG"
+EnglishMessageUSA = false
+KoreanMessage = false
+
+[CREDIT_LOG_TOTAL_CREDIT]
+JapaneseMessage = "TOTAL CREDITS"
+EnglishMessageUSA = false
+KoreanMessage = false
+
+[CREDIT_LOG_COIN_CREDIT]
+JapaneseMessage = "    COINS CREDITS"
+EnglishMessageUSA = false
+KoreanMessage = false
+
+[CREDIT_LOG_SERVICE_CREDIT]
+JapaneseMessage = "    SERVICE CREDITS"
+EnglishMessageUSA = false
+KoreanMessage = false
+
+[CREDIT_LOG_E_MONEY_CREDIT]
+JapaneseMessage = "    E-PAYMENT CREDITS"
+EnglishMessageUSA = false
+KoreanMessage = false
+
+[CREDIT_LOG_AIMEPAY_CREDIT]
+JapaneseMessage = "    AimePay CREDITS"
+EnglishMessageUSA = false
+KoreanMessage = false
+
+[CREDIT_LOG_TOTAL_COIN]
+JapaneseMessage = "TOTAL COINS INSERTED"
+EnglishMessageUSA = false
+KoreanMessage = false
+
+[CREDIT_LOG_E_MONEY_COIN]
+JapaneseMessage = "    E-COINS INSERTED"
+EnglishMessageUSA = false
+KoreanMessage = false
+
+[CREDIT_LOG_CLEAR_BACKUP]
+JapaneseMessage = "CREDITS LOG INITIALIZATION"
+EnglishMessageUSA = false
+KoreanMessage = false
+
+[CREDIT_LOG_CLEAR_BACKUP_WARNING]
+JapaneseMessage = """【CAUTION ! 】
+You are about to initialize the credit log.
+This operation can not be undone.
+Are you really sure ?
+
+Select \"OK\" to initialize."""
+EnglishMessageUSA = false
+KoreanMessage = false
+
+[CREDIT_LOG_CLEAR_BACKUP_SUCCESS]
+JapaneseMessage = "Credit log reset succeeded."
+EnglishMessageUSA = false
+KoreanMessage = false
+
+[CREDIT_LOG_CLEAR_BACKUP_FAILURE]
+JapaneseMessage = "Failed to reset credit log."
+EnglishMessageUSA = false
+KoreanMessage = false
+
+[DISPLAY_TITLE]
+JapaneseMessage = "TEST OF COLOR DISPLAY"
+EnglishMessageUSA = false
+KoreanMessage = false
+
+[NETWORK_TEST_TITLE]
+JapaneseMessage = "NETWORK TESTING"
+EnglishMessageUSA = false
+KoreanMessage = false
+
+[NETWORK_TEST_START]
+JapaneseMessage = "START NETWORK TEST"
+EnglishMessageUSA = false
+KoreanMessage = false
+
+[NETWORK_TEST_WORKING]
+JapaneseMessage = "RUNNING NETWORK TEST"
+EnglishMessageUSA = false
+KoreanMessage = false
+
+[NETWORK_TEST_START_FAILURE]
+JapaneseMessage = "FAILED TO START NETWROK TEST"
+EnglishMessageUSA = false
+KoreanMessage = false
+
+[NETWORK_TEST_FINISHED]
+JapaneseMessage = "NETWORK TEST HAS ENDED"
+EnglishMessageUSA = false
+KoreanMessage = false
+
+[NETWORK_TEST_TITLE_START]
+JapaneseMessage = "START TITLE SERVER COMMUNICATION TEST"
+EnglishMessageUSA = false
+KoreanMessage = false
+
+[NETWORK_TEST_TITLE_WORKING]
+JapaneseMessage = "RUNNING TITLE SERVER COMMUNICATION TEST"
+EnglishMessageUSA = false
+KoreanMessage = false
+
+[NETWORK_TEST_TITLE_FINISHED]
+JapaneseMessage = "TITLE SERVER COMMUNICATION TEST HAS ENDED"
+EnglishMessageUSA = false
+KoreanMessage = false
+
+[NETWORK_TEST_ITEM]
+JapaneseMessage = "<SUBJECT>"
+EnglishMessageUSA = false
+KoreanMessage = false
+
+[NETWORK_TEST_PROGRESS]
+JapaneseMessage = "<PROGRESS>"
+EnglishMessageUSA = false
+KoreanMessage = false
+
+[NETWORK_TEST_RESULT]
+JapaneseMessage = "<RESULT>"
+EnglishMessageUSA = false
+KoreanMessage = false
+
+[NETWORK_TEST_IP_ADDRESS]
+JapaneseMessage = "IP ADDRESS"
+EnglishMessageUSA = false
+KoreanMessage = false
+
+[NETWORK_TEST_GATEWAY]
+JapaneseMessage = "GATEWAY"
+EnglishMessageUSA = false
+KoreanMessage = false
+
+[NETWORK_TEST_LAN]
+JapaneseMessage = "LAN (DNS)"
+EnglishMessageUSA = false
+KoreanMessage = false
+
+[NETWORK_TEST_HOPS]
+JapaneseMessage = "HOPS"
+EnglishMessageUSA = false
+KoreanMessage = false
+
+[NETWORK_TEST_LINE_TYPE]
+JapaneseMessage = "LINE TYPE"
+EnglishMessageUSA = false
+KoreanMessage = false
+
+[NETWORK_TEST_ALLNET_AUTH]
+JapaneseMessage = "ALL.Net AUTHENTICATION"
+EnglishMessageUSA = false
+KoreanMessage = false
+
+[NETWORK_TEST_AIME_SERVER]
+JapaneseMessage = "Aime SERVER"
+EnglishMessageUSA = false
+KoreanMessage = false
+
+[NETWORK_TEST_TITLE_SERVER]
+JapaneseMessage = "TITLE SERVER"
+EnglishMessageUSA = false
+KoreanMessage = false
+
+[NETWORK_TEST_E_MONEY]
+JapaneseMessage = "E-PAYMENT SERVER"
+EnglishMessageUSA = false
+KoreanMessage = false
+
+[NETWORK_TEST_AIMEPAY]
+JapaneseMessage = "AimePay SERVER"
+EnglishMessageUSA = false
+KoreanMessage = false
+
+[NETWORK_TEST_NONE]
+JapaneseMessage = "WAITING"
+EnglishMessageUSA = false
+KoreanMessage = false
+
+[NETWORK_TEST_BUSY]
+JapaneseMessage = "RUNNING"
+EnglishMessageUSA = false
+KoreanMessage = false
+
+[NETWORK_TEST_DONE]
+JapaneseMessage = "COMPLETE"
+EnglishMessageUSA = false
+KoreanMessage = false
+
+[NETWORK_TEST_GOOD]
+JapaneseMessage = "GOOD"
+EnglishMessageUSA = false
+KoreanMessage = false
+
+[NETWORK_TEST_BAD]
+JapaneseMessage = "BAD"
+EnglishMessageUSA = false
+KoreanMessage = false
+
+["NETWORK_TEST_N/A"]
+JapaneseMessage = "N/A"
+EnglishMessageUSA = false
+KoreanMessage = false
+
+[INSTALL_TITLE]
+JapaneseMessage = "INSTALLATION INFORMATION"
+EnglishMessageUSA = false
+KoreanMessage = false
+
+[INSTALL_NETWORK_STATUS]
+JapaneseMessage = "NETWORK CONNECTION"
+EnglishMessageUSA = false
+KoreanMessage = false
+
+[INSTALL_ALLNET_AUTH_STATUS]
+JapaneseMessage = "ALL.Net AUTHENTICATION"
+EnglishMessageUSA = false
+KoreanMessage = false
+
+[INSTALL_LAN_INSTALL_ROLE]
+JapaneseMessage = "LAN INSTALL ROLE"
+EnglishMessageUSA = false
+KoreanMessage = false
+
+[INSTALL_REBOOT_REQUIRE]
+JapaneseMessage = "RE-BOOT REQUEST"
+EnglishMessageUSA = false
+KoreanMessage = false
+
+[INSTALL_APP_STATUS_TITLE]
+JapaneseMessage = "<APPLICATION DATA>"
+EnglishMessageUSA = false
+KoreanMessage = false
+
+[INSTALL_APP_VERSION]
+JapaneseMessage = "    CURRENT APP VERSION"
+EnglishMessageUSA = false
+KoreanMessage = false
+
+[INSTALL_ODER_TIME]
+JapaneseMessage = "    AVAILABLE DATE"
+EnglishMessageUSA = false
+KoreanMessage = false
+
+[INSTALL_RELEASE_TIME]
+JapaneseMessage = "    RELEASE DATE"
+EnglishMessageUSA = false
+KoreanMessage = false
+
+[INSTALL_DELIVERY_PROGRESS]
+JapaneseMessage = "    DL PROGRESS"
+EnglishMessageUSA = false
+KoreanMessage = false
+
+[INSTALL_OPT_STATUS_TITLE]
+JapaneseMessage = "<OPTION DATA>"
+EnglishMessageUSA = false
+KoreanMessage = false
+
+[INSTALL_NONE_VERSION]
+JapaneseMessage = "---.--.--"
+EnglishMessageUSA = false
+KoreanMessage = false
+
+[INSTALL_NONE_DATE]
+JapaneseMessage = "(---- / -- / --) -- : -- : --"
+EnglishMessageUSA = false
+KoreanMessage = false
+
+[INSTALL_NONE_PROGRESS]
+JapaneseMessage = "- ％ (--/--)"
+EnglishMessageUSA = false
+KoreanMessage = false
+
+[INSTALL_SERVER]
+JapaneseMessage = "SERVER"
+EnglishMessageUSA = false
+KoreanMessage = false
+
+[INSTALL_CLIENT]
+JapaneseMessage = "CLIENT"
+EnglishMessageUSA = false
+KoreanMessage = false
+
+[ICCARD_TITLE]
+JapaneseMessage = "TEST OF CARD READER"
+EnglishMessageUSA = false
+KoreanMessage = false
+
+[ICCARD_STATUS]
+JapaneseMessage = "READER STATUS"
+EnglishMessageUSA = false
+KoreanMessage = false
+
+[ICCARD_READ_RESULT]
+JapaneseMessage = "READING RESULT"
+EnglishMessageUSA = false
+KoreanMessage = false
+
+[ICCARD_OFFLINE_ID]
+JapaneseMessage = "OFFLINE ID"
+EnglishMessageUSA = false
+KoreanMessage = false
+
+[ICCARD_SUBJECT]
+JapaneseMessage = "<SUBJECT>"
+EnglishMessageUSA = false
+KoreanMessage = false
+
+[ICCARD_RESULT]
+JapaneseMessage = "<RESULT>"
+EnglishMessageUSA = false
+KoreanMessage = false
+
+[ICCARD_START_READ]
+JapaneseMessage = "START READING"
+EnglishMessageUSA = false
+KoreanMessage = false
+
+[ICCARD_STOP_READ]
+JapaneseMessage = "STOP READING"
+EnglishMessageUSA = false
+KoreanMessage = false
+
+[ICCARD_READING]
+JapaneseMessage = "READING"
+EnglishMessageUSA = false
+KoreanMessage = false
+
+[ICCARD_NOT_CONNECTED]
+JapaneseMessage = "Aime READER UNDETECTED"
+EnglishMessageUSA = false
+KoreanMessage = false
+
+[ICCARD_READ_FAILURE]
+JapaneseMessage = "READ FAILED"
+EnglishMessageUSA = false
+KoreanMessage = false
+
+[ICCARD_WAITING]
+JapaneseMessage = "WAITING"
+EnglishMessageUSA = false
+KoreanMessage = false
+
+[PLAY_LOG_TITLE]
+JapaneseMessage = "LOG"
+EnglishMessageUSA = false
+KoreanMessage = false
+
+[PLAY_LOG_SUB_TITLE_FORMAT]
+JapaneseMessage = """{0} 
+{1}"""
+EnglishMessageUSA = false
+KoreanMessage = false
+
+[PLAY_LOG_TOTAL]
+JapaneseMessage = "TOTAL PLAY LOG"
+EnglishMessageUSA = false
+KoreanMessage = false
+
+[PLAY_LOG_HEADER_TOTAL]
+JapaneseMessage = "TOTAL"
+EnglishMessageUSA = false
+KoreanMessage = false
+
+[PLAY_LOG_WEEK_AVERAGE]
+JapaneseMessage = "AVERAGE PLAY TIMES (DAILY)"
+EnglishMessageUSA = false
+KoreanMessage = false
+
+[PLAY_LOG_HOUR_AVERAGE]
+JapaneseMessage = "AVERAGE PLAY TIMES (HOURLY)"
+EnglishMessageUSA = false
+KoreanMessage = false
+
+[PLAY_LOG_WEEK_AVERAGE_TAB]
+JapaneseMessage = "    AVERAGE PLAY TIMES (DAILY)"
+EnglishMessageUSA = false
+KoreanMessage = false
+
+[PLAY_LOG_HOUR_AVERAGE_TAB]
+JapaneseMessage = "    AVERAGE PLAY TIMES (HOURLY)"
+EnglishMessageUSA = false
+KoreanMessage = false
+
+[PLAY_LOG_RANGE]
+JapaneseMessage = "PLAY LOG (WITHIN THE PERIOD)"
+EnglishMessageUSA = false
+KoreanMessage = false
+
+[PLAY_LOG_ACCOUNTING]
+JapaneseMessage = "PLAY COUNT LOG"
+EnglishMessageUSA = false
+KoreanMessage = false
+
+[PLAY_LOG_SERVICE]
+JapaneseMessage = "SERVICE SWITCH LOG"
+EnglishMessageUSA = false
+KoreanMessage = false
+
+[PLAY_LOG_ERROR]
+JapaneseMessage = "ERROR LOG"
+EnglishMessageUSA = false
+KoreanMessage = false
+
+[PLAY_LOG_OPERATING_TIME]
+JapaneseMessage = "OPERATION TIME"
+EnglishMessageUSA = false
+KoreanMessage = false
+
+[PLAY_LOG_PLAY_TIME]
+JapaneseMessage = "PLAY TIME"
+EnglishMessageUSA = false
+KoreanMessage = false
+
+[PLAY_LOG_OPERATING_RATE]
+JapaneseMessage = "RATE OF OPERATION"
+EnglishMessageUSA = false
+KoreanMessage = false
+
+[PLAY_LOG_PLAY_COUNT]
+JapaneseMessage = "PLAYS"
+EnglishMessageUSA = false
+KoreanMessage = false
+
+[PLAY_LOG_PLAY_TIME_AVERAGE]
+JapaneseMessage = "AVE OF PLAY TIME"
+EnglishMessageUSA = false
+KoreanMessage = false
+
+[PLAY_LOG_FREE_PLAY_COUNT]
+JapaneseMessage = "FREE-PLAYS"
+EnglishMessageUSA = false
+KoreanMessage = false
+
+[PLAY_LOG_SERVICE_COUNT]
+JapaneseMessage = "SERVICE CREDIT COUNT"
+EnglishMessageUSA = false
+KoreanMessage = false
+
+[PLAY_LOG_RESET_RANGE]
+JapaneseMessage = "RESET THE PERIOD"
+EnglishMessageUSA = false
+KoreanMessage = false
+
+[PLAY_LOG_UNTIL_NOW]
+JapaneseMessage = " ～ NOW"
+EnglishMessageUSA = false
+KoreanMessage = false
+
+[PLAY_LOG_EMPTY_ERROR_LOG]
+JapaneseMessage = "There are no error logs."
+EnglishMessageUSA = false
+KoreanMessage = false
+
+[PLAY_LOG_EMPTY_SERVICE_LOG]
+JapaneseMessage = "There are no service credit logs."
+EnglishMessageUSA = false
+KoreanMessage = false
+
+[PLAY_LOG_WARNING]
+JapaneseMessage = """Are you sure you want to reset 
+the log aggregation period ?"""
+EnglishMessageUSA = false
+KoreanMessage = false
+
+[PLAY_LOG_LAST_WARNING]
+JapaneseMessage = """【FINAL CONFIRMATION】
+This operation can not be undone.
+Are you really sure ?"""
+EnglishMessageUSA = false
+KoreanMessage = false
+
+[PLAY_LOG_RESET_PERIOD_WARNING]
+JapaneseMessage = """【CAUTION ! 】
+You are about to reset 
+the log aggregation period .
+
+This operation can not be undone.
+Are you really sure ?
+
+Select \"OK\" to reset."""
+EnglishMessageUSA = false
+KoreanMessage = false
+
+[PLAY_LOG_CLEAR_BACKUP_SUCCESS]
+JapaneseMessage = "Period log reset succeeded."
+EnglishMessageUSA = false
+KoreanMessage = false
+
+[PLAY_LOG_CLEAR_BACKUP_FAILURE]
+JapaneseMessage = "Failed to reset period log."
+EnglishMessageUSA = false
+KoreanMessage = false
+
+[PLAY_LOG_MAX_NUMBER]
+JapaneseMessage = "LATEST <NUM>"
+EnglishMessageUSA = false
+KoreanMessage = false
+
+[PLAY_LOG_PAGE_NUMBER_INFO]
+JapaneseMessage = "LATEST <NUM>"
+EnglishMessageUSA = false
+KoreanMessage = false
+
+[PLAY_LOG_DISPLAY_PAGE_INFO]
+JapaneseMessage = "[PAGE <CURRENT> : SHOWING <FROM> TO <TO> OF <NUM> ITEMS]"
+EnglishMessageUSA = false
+KoreanMessage = false
+
+[PLAY_LOG_GO_TO_NEXT_PAGE]
+JapaneseMessage = "GO TO NEXT PAGE"
+EnglishMessageUSA = false
+KoreanMessage = false
+
+[PLAY_LOG_COMPLETE_GAMEPLAY_TIMES]
+JapaneseMessage = "COMPLETE GAMEPLAY TIMES"
+EnglishMessageUSA = false
+KoreanMessage = false
+
+[PLAY_LOG_TOTAL_VIP_MEMBERS]
+JapaneseMessage = "TOTAL VIP MEMBERS"
+EnglishMessageUSA = false
+KoreanMessage = false
+
+[PLAY_LOG_COMPLETE_BOOST_BATCH_SILVER]
+JapaneseMessage = "BOOST BATCH SILVER"
+EnglishMessageUSA = false
+KoreanMessage = false
+
+[PLAY_LOG_COMPLETE_BOOST_BATCH_GOLD]
+JapaneseMessage = "BOOST BATCH GOLD"
+EnglishMessageUSA = false
+KoreanMessage = false
+
+[PLAY_LOG_COMPLETE_GAMEPLAY_FREETIME_TIMES]
+JapaneseMessage = "COMPLETE FREETIME PLAY TIMES"
+EnglishMessageUSA = false
+KoreanMessage = false
+
+[SYSTEM_TITLE]
+JapaneseMessage = "SYSTEM SETTING"
+EnglishMessageUSA = false
+KoreanMessage = false
+
+[CLOSING_TITLE]
+JapaneseMessage = "CLOSING TIME SETTING"
+EnglishMessageUSA = false
+KoreanMessage = false
+
+[CLOSING_BULK_CHANGE]
+JapaneseMessage = "ALL DAYS OF THE WEEK"
+EnglishMessageUSA = false
+KoreanMessage = false
+
+[CLOSING_REBOOT_MESSAGE]
+JapaneseMessage = """Reboot to apply closing time settings.
+Please wait a moment."""
+EnglishMessageUSA = false
+KoreanMessage = false
+
+[CLOSING_APPLY_AND_REBOOT]
+JapaneseMessage = "APPLY SETTINGS AND RE-BOOT"
+EnglishMessageUSA = false
+KoreanMessage = false
+
+[CLOSING_RETURN_WITHOUT_APPLYING]
+JapaneseMessage = "RETURN WITHOUT APPLYING SETTINGS"
+EnglishMessageUSA = false
+KoreanMessage = false
+
+[MUSICS_PER_PLAY_TITLE]
+JapaneseMessage = "SONGS FOR 1-PLAY SETTING"
+EnglishMessageUSA = false
+KoreanMessage = false
+
+[MUSICS_PER_PLAY_SUBJECT]
+JapaneseMessage = "SONGS FOR 1-PLAY"
+EnglishMessageUSA = false
+KoreanMessage = false
+
+[HARDWARE_TITLE]
+JapaneseMessage = "HARDWARE INFORMATION"
+EnglishMessageUSA = false
+KoreanMessage = false
+
+[HARDWARE_HOUSING_TITLE]
+JapaneseMessage = "<HOUSING>"
+EnglishMessageUSA = false
+KoreanMessage = false
+
+[HARDWARE_HOUSING_ID]
+JapaneseMessage = "HOUSING ID"
+EnglishMessageUSA = false
+KoreanMessage = false
+
+[HARDWARE_AIME_TITLE]
+JapaneseMessage = "<Aime READER>"
+EnglishMessageUSA = false
+KoreanMessage = false
+
+[HARDWARE_AIME_HW_VERSION]
+JapaneseMessage = "HARDWARE VERSION"
+EnglishMessageUSA = false
+KoreanMessage = false
+
+[HARDWARE_AIME_FW_VERSION]
+JapaneseMessage = "FIRMWARE VERSION"
+EnglishMessageUSA = false
+KoreanMessage = false
+
+[HARDWARE_TOUCH_TITLE]
+JapaneseMessage = "<TOUCH DEVICE>"
+EnglishMessageUSA = false
+KoreanMessage = false
+
+[HARDWARE_TOUCH_COM_PORT]
+JapaneseMessage = "COMPORT NUMBER"
+EnglishMessageUSA = false
+KoreanMessage = false
+
+[HARDWARE_SYNC_BOARD_VERSION]
+JapaneseMessage = "SYNC BOARD VERSION"
+EnglishMessageUSA = false
+KoreanMessage = false
+
+[HARDWARE_UNIT_BOARD_VERSION]
+JapaneseMessage = "UNIT BOARD VERSION"
+EnglishMessageUSA = false
+KoreanMessage = false
+
+[HARDWARE_TOUCH_MISMATCH_VERSION_UNIT]
+JapaneseMessage = "(MISMATCH UNIT ID)"
+EnglishMessageUSA = false
+KoreanMessage = false
+
+[HARDWARE_TOUCH_LED_TITLE]
+JapaneseMessage = "<LED DEVICE>"
+EnglishMessageUSA = false
+KoreanMessage = false
+
+[HARDWARE_TOUCH_LED_FW_VERSION]
+JapaneseMessage = "FIRMWARE VERSION"
+EnglishMessageUSA = false
+KoreanMessage = false
+
+[HARDWARE_COM_PORT_DISPLAY]
+JapaneseMessage = "COM<NUM_L>(<STR_L>) - COM<NUM_R>(<STR_R>)"
+EnglishMessageUSA = false
+KoreanMessage = false
+
+[HARDWARE_FW_VERSION_DISPLAY]
+JapaneseMessage = "<VERSION_L> - <VERSION_R>"
+EnglishMessageUSA = false
+KoreanMessage = false
+
+[FACTORY_TITLE]
+JapaneseMessage = "出荷OK"
+EnglishMessageUSA = false
+KoreanMessage = false
+
+[FACTORY_DESCRIPTION]
+JapaneseMessage = """出荷処理を行います。
+『LANケーブル』を接続してください。
+準備が出来たら『ヘッドホンボリュームボタン』を
+同時押ししてください。"""
+EnglishMessageUSA = false
+KoreanMessage = false
+
+[FACTORY_ACCSESS_ERROR]
+JapaneseMessage = """タイトルサーバーにアクセスできません。
+筐体番号の登録に失敗しました。
+LANケーブルの接続を確認して再度実行してください。"""
+EnglishMessageUSA = false
+KoreanMessage = false
+
+[FACTORY_DONE]
+JapaneseMessage = """この筐体の筐体番号は『{0}』です。
+筐体番号を確認したら電源を切ってください。
+出荷処理は終了です。"""
+EnglishMessageUSA = false
+KoreanMessage = false
+
+[FACTORY_FILE_DELETE_ERROR]
+JapaneseMessage = """出荷用ファイルを削除できませんでした。
+再起動後、\"出荷OK\"を再度実行してください。"""
+EnglishMessageUSA = false
+KoreanMessage = false
+
+[FACTORY_FILE_CREATE_ERROR]
+JapaneseMessage = """初期化用ファイルを作成できませんでした。
+再起動後、\"出荷OK\"を再度実行してください。"""
+EnglishMessageUSA = false
+KoreanMessage = false
+
+[EMONEY_TITLE]
+JapaneseMessage = "E-PAYMENT INFORMATION"
+EnglishMessageUSA = false
+KoreanMessage = false
+
+[EMONEY_TERMINAL_AUTH]
+JapaneseMessage = "AUTHENTICATE TERMINAL"
+EnglishMessageUSA = false
+KoreanMessage = false
+
+[EMONEY_TERMINAL_REMOVE]
+JapaneseMessage = "REMOVE TERMINAL"
+EnglishMessageUSA = false
+KoreanMessage = false
+
+[EMONEY_TERMINAL_ID]
+JapaneseMessage = "TERMINAL ID"
+EnglishMessageUSA = false
+KoreanMessage = false
+
+[EMONEY_CANCEL_OPERATION]
+JapaneseMessage = "CANCEL  OPERATION"
+EnglishMessageUSA = false
+KoreanMessage = false
+
+[EMONEY_SHOW_DEAL_HISTORY]
+JapaneseMessage = "SHOW DEAL HISTORIES"
+EnglishMessageUSA = false
+KoreanMessage = false
+
+[EMONEY_TERMINAL_AUTHENTICATE_STATUS]
+JapaneseMessage = "AUTHENTICATE STATUS"
+EnglishMessageUSA = false
+KoreanMessage = false
+
+[EMONEY_AUTHENTICATED_STATUS_TEXT]
+JapaneseMessage = "AUTHENTICATED"
+EnglishMessageUSA = false
+KoreanMessage = false
+
+[EMONEY_NOT_AUTHENTICATED_STATUS_TEXT]
+JapaneseMessage = "---"
+EnglishMessageUSA = false
+KoreanMessage = false
+
+[EMONEY_REMOVE_TERMINAL_CONFIRM]
+JapaneseMessage = """Are you sure you want to remove 
+the terminal ?"""
+EnglishMessageUSA = false
+KoreanMessage = false
+
+[EMONEY_DEAL_HISTORY]
+JapaneseMessage = "DEAL HISTORY"
+EnglishMessageUSA = false
+KoreanMessage = false
+
+[EMONEY_DEAL_DATE]
+JapaneseMessage = "DATE"
+EnglishMessageUSA = false
+KoreanMessage = false
+
+[EMONEY_DEAL_RESULT]
+JapaneseMessage = "RESULT"
+EnglishMessageUSA = false
+KoreanMessage = false
+
+[EMONEY_DEAL_NUMBER]
+JapaneseMessage = "SERIAL NUMBER"
+EnglishMessageUSA = false
+KoreanMessage = false
+
+[EMONEY_DEAL_CARD_NUMBER]
+JapaneseMessage = "CARD"
+EnglishMessageUSA = false
+KoreanMessage = false
+
+[EMONEY_DEAL_BRAND]
+JapaneseMessage = "BRAND"
+EnglishMessageUSA = false
+KoreanMessage = false
+
+[EMONEY_DEAL_AMOUNT]
+JapaneseMessage = "AMOUNT"
+EnglishMessageUSA = false
+KoreanMessage = false
+
+[EMONEY_BALANCE_BEFORE]
+JapaneseMessage = "BEFORE BALANCE"
+EnglishMessageUSA = false
+KoreanMessage = false
+
+[EMONEY_BALANCE_AFTER]
+JapaneseMessage = "AFTER BALANCE"
+EnglishMessageUSA = false
+KoreanMessage = false
+
+[EMONEY_MESSAGE]
+JapaneseMessage = "CULLENTLY. E-PAYMENT SERVICE IS NOT AVAILABLE."
+EnglishMessageUSA = false
+KoreanMessage = false
+
+[EMONEY_NOT_COMPATIBLE]
+JapaneseMessage = """Currently not supported.
+Please wait for the update."""
+EnglishMessageUSA = false
+KoreanMessage = false
+
+[EMONEY_DEAL_HISTORY_NUM]
+JapaneseMessage = "SHOWING <CURRENT> OF <NUM> ITEMS"
+EnglishMessageUSA = false
+KoreanMessage = false
+
+[EMONEY_NO_DEAL_HISTORIES_MESSAGE]
+JapaneseMessage = "There are no deal histories."
+EnglishMessageUSA = false
+KoreanMessage = false
+
+[EMONEY_TESTMODE_OPERATION_ERROR_MESSAGE]
+JapaneseMessage = """Terminal operation error has occurred.
+Please check the VFD."""
+EnglishMessageUSA = false
+KoreanMessage = false
+
+[VFDTEST_TITLE]
+JapaneseMessage = "TEST OF VFD"
+EnglishMessageUSA = false
+KoreanMessage = false
+
+[VFDTEST_MESSAGE]
+JapaneseMessage = """RUNNING VFD TEST.
+PLEASE CHECK THE VFD."""
+EnglishMessageUSA = false
+KoreanMessage = false
+
+[REBOOT_TITLE]
+JapaneseMessage = "RE-BOOT FOR SOFTWARE UPDATE"
+EnglishMessageUSA = false
+KoreanMessage = false
+
+[REBOOT_MESSAGE]
+JapaneseMessage = """RE-BOOT FOR SOFTWARE UPDATE.
+PLEASE WAIT A MOMENT."""
+EnglishMessageUSA = false
+KoreanMessage = false
+
+[DEVICE_TEST_TITLE]
+JapaneseMessage = "DEVICE TEST MENU"
+EnglishMessageUSA = false
+KoreanMessage = false
+
+[DEVICE_SETTING_TITLE]
+JapaneseMessage = "DEVICE SETTING"
+EnglishMessageUSA = false
+KoreanMessage = false
+
+[DEVICE_SETTING_COIN_BLOCKER_POLARITY]
+JapaneseMessage = "COIN BLOCKER POLARITY"
+EnglishMessageUSA = false
+KoreanMessage = false
+
+[PASSWORD_FOR_MUSICS_PER_PLAY_TITLE]
+JapaneseMessage = "SONGS FOR 1-PLAY SETTING [PW]"
+EnglishMessageUSA = false
+KoreanMessage = false
+
+[PASSWORD]
+JapaneseMessage = "PASSWORD"
+EnglishMessageUSA = false
+KoreanMessage = false
+
+[PASSWORD_DIFFERENT]
+JapaneseMessage = "PLEASE INPUT CORRECT PASSWORD."
+EnglishMessageUSA = false
+KoreanMessage = false
+
+[RETURN_TITLE_DEFAULT]
+JapaneseMessage = "TITLE"
+EnglishMessageUSA = false
+KoreanMessage = false
+
+[RETURN_FORMAT]
+JapaneseMessage = "END (RETURN TO {0})"
+EnglishMessageUSA = false
+KoreanMessage = false
+
+[CONTINUE_TIMES_TITLE]
+JapaneseMessage = "CONTINUE TIMES SETTING"
+EnglishMessageUSA = false
+KoreanMessage = false
+
+[CONTINUE_TIMES_SUBJECT]
+JapaneseMessage = "CONTINUE TIMES"
+EnglishMessageUSA = false
+KoreanMessage = false
+
+[FIRST_TIME_AIME_FREE_PLAY_TITLE]
+JapaneseMessage = "FIRST TIME AIME FREEPLAY SETTING"
+EnglishMessageUSA = false
+KoreanMessage = false
+
+[FIRST_TIME_AIME_FREE_PLAY_SUBJECT]
+JapaneseMessage = "FIRST TIME AIME FREEPLAY"
+EnglishMessageUSA = false
+KoreanMessage = false
+
+[COMPETITION_MODE_TITLE]
+JapaneseMessage = "EVENT MODE SETTING"
+EnglishMessageUSA = false
+KoreanMessage = false
+
+[COMPETITION_MODE_SUBJECT]
+JapaneseMessage = "EVENT MODE"
+EnglishMessageUSA = false
+KoreanMessage = false

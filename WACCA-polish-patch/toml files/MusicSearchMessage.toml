@@ -1,0 +1,153 @@
+[SORT_NEWLY]
+JapaneseMessage = "オープン順　(最近２週間) "
+EnglishMessageUSA = "Unlock Order (Last 2 Weeks)"
+KoreanMessage = "오픈순 (최근 2주간)"
+
+[SORT_DIFFICULTY_HIGH]
+JapaneseMessage = "難易度順　(最高難易度)"
+EnglishMessageUSA = "Difficulty Order (Highest)"
+KoreanMessage = "난이도순 (최고 난이도)"
+
+[SORT_DIFFICULTY_EXPERT]
+JapaneseMessage = "難易度順　(EXPERT)"
+EnglishMessageUSA = "Difficulty Order (EXPERT)"
+KoreanMessage = "난이도순 (EXPERT)"
+
+[SORT_DIFFICULTY_HARD]
+JapaneseMessage = "難易度順　(HARD)"
+EnglishMessageUSA = "Difficulty Order (HARD)"
+KoreanMessage = "난이도순 (HARD)"
+
+[SORT_DIFFICULTY_NORMAL]
+JapaneseMessage = "難易度順　(NORMAL)"
+EnglishMessageUSA = "Difficulty Order (NORMAL)"
+KoreanMessage = "난이도순 (NORMAL)"
+
+[SORT_RANKING]
+JapaneseMessage = "人気TOP30ランキング"
+EnglishMessageUSA = "TOP 30 Ranking"
+KoreanMessage = "인기 TOP 30 랭킹"
+
+[SORT_MUSICNAME]
+JapaneseMessage = "曲名順"
+EnglishMessageUSA = "Song Name"
+KoreanMessage = "곡명순"
+
+[SORT_NONCLEAR]
+JapaneseMessage = "クリアしていない"
+EnglishMessageUSA = "Uncleared"
+KoreanMessage = "클리어 하지 않음"
+
+[SORT_NONCLEARINFERNO]
+JapaneseMessage = "未クリア　(INFERNO)"
+EnglishMessageUSA = "Uncleared (INFERNO)"
+KoreanMessage = "미클리어 (INFERNO)"
+
+[SORT_NONCLEAREXPERT]
+JapaneseMessage = "未クリア　(EXPERT)"
+EnglishMessageUSA = "Uncleared (EXPERT)"
+KoreanMessage = "미클리어 (EXPERT)"
+
+[SORT_NONCLEARHARD]
+JapaneseMessage = "未クリア　(HARD)"
+EnglishMessageUSA = "Uncleared (HARD)"
+KoreanMessage = "미클리어 (HARD)"
+
+[SORT_NONCLEARNORMAL]
+JapaneseMessage = "未クリア　(NORMAL)"
+EnglishMessageUSA = "Uncleared (NORMAL)"
+KoreanMessage = "미클리어 (NORMAL)"
+
+[SORT_UNLOCKABLE]
+JapaneseMessage = "アンロック可能"
+EnglishMessageUSA = "Unlockable"
+KoreanMessage = "UNLOCK 가능"
+
+[SORT_LOCKED]
+JapaneseMessage = "ロック中"
+EnglishMessageUSA = "Locked"
+KoreanMessage = "잠금 악곡"
+
+[SORT_NONPLAY]
+JapaneseMessage = "未プレイ"
+EnglishMessageUSA = "Unplayed"
+KoreanMessage = "미플레이"
+
+[SORT_NONFULLCOMBOALL]
+JapaneseMessage = """FULL COMBOクリアしていない
+(全難易度)"""
+EnglishMessageUSA = """Full Combo Not Cleared
+(All Difficulties)"""
+KoreanMessage = """FULL COMBO 클리어하지 않음
+(모든난이도)"""
+
+[SORT_NONFULLCOMBOINFERNO]
+JapaneseMessage = """FULL COMBOクリアしていない
+(INFERNO)"""
+EnglishMessageUSA = """Full Combo Not Cleared
+(INFERNO)"""
+KoreanMessage = """FULL COMBO 클리어하지 않음
+(INFERNO)"""
+
+[SORT_NONFULLCOMBOEXPERT]
+JapaneseMessage = """FULL COMBOクリアしていない
+(EXPERT)"""
+EnglishMessageUSA = """Full Combo Not Cleared
+(EXPERT)"""
+KoreanMessage = """FULL COMBO 클리어하지 않음
+(EXPERT)"""
+
+[SORT_NONSSALL]
+JapaneseMessage = "SSクリアしていない　(全難易度)"
+EnglishMessageUSA = "SS Not Cleared (All Difficulties)"
+KoreanMessage = "SS 클리어하지 않음 (모든 난이도)"
+
+[SORT_NONSSINFERNO]
+JapaneseMessage = "SSクリアしていない　(INFERNO)"
+EnglishMessageUSA = "SS Not Cleared (INFERNO)"
+KoreanMessage = "SS 클리어하지 않음 (INFERNO)"
+
+[SORT_NONSSEXPERT]
+JapaneseMessage = "SSクリアしていない　(EXPERT)"
+EnglishMessageUSA = "SS Not Cleared (EXPERT)"
+KoreanMessage = "SS 클리어하지 않음 (EXPERT)"
+
+[SORT_NONSSSALL]
+JapaneseMessage = "SSSクリアしていない　(全難易度)"
+EnglishMessageUSA = "SSS Not Cleared (All Difficulties)"
+KoreanMessage = "SSS 클리어하지 않음 (모든 난이도)"
+
+[SORT_NONSSSINFERNO]
+JapaneseMessage = "SSSクリアしていない　(INFERNO)"
+EnglishMessageUSA = "SSS Not Cleared (INFERNO)"
+KoreanMessage = "SSS 클리어하지 않음 (INFERNO)"
+
+[SORT_NONSSSEXPERT]
+JapaneseMessage = "SSSクリアしていない　(EXPERT)"
+EnglishMessageUSA = "SSS Not Cleared (EXPERT)"
+KoreanMessage = "SSS 클리어하지 않음 (EXPERT)"
+
+[SORT_NONMASTERALL]
+JapaneseMessage = "MASTERクリアしていない　(全難易度)"
+EnglishMessageUSA = "MASTER Not Cleared (All Difficulties)"
+KoreanMessage = "MASTER 클리어하지 않음 (모든 난이도)"
+
+[SORT_NONMASTERINFERNO]
+JapaneseMessage = "MASTERクリアしていない　(INFERNO)"
+EnglishMessageUSA = "MASTER Not Cleared (INFERNO)"
+KoreanMessage = "MASTER 클리어하지 않음 (INFERNO)"
+
+[SORT_NONMASTEREXPERT]
+JapaneseMessage = "MASTERクリアしていない　(EXPERT)"
+EnglishMessageUSA = "MASTER Not Cleared (EXPERT)"
+KoreanMessage = "MASTER 클리어하지 않음 (EXPERT)"
+
+[SORT_FEWMISSINFERNO]
+JapaneseMessage = "MISS１～２回でクリアした　(INFERNO)"
+EnglishMessageUSA = "Cleared with 1~2 MISSes (INFERNO)"
+KoreanMessage = "MISS 1~2회로 클리어 (INFERNO)"
+
+[SORT_FEWMISSEXPERT]
+JapaneseMessage = "MISS１～２回でクリアした　(EXPERT)"
+EnglishMessageUSA = "Cleared with 1~2 MISSes (EXPERT)"
+KoreanMessage = "MISS 1~2회로 클리어 (EXPERT)"

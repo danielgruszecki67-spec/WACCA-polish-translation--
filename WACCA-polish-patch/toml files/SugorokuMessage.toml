@@ -1,0 +1,373 @@
+[Sugoroku_Select_Title]
+JapaneseMessage = "ゲート選択"
+EnglishMessageUSA = "Selekcja bramy ewentowej"
+KoreanMessage = "게이트 선택"
+
+[Sugoroku_Name_000]
+JapaneseMessage = "WACCA S ゲート"
+EnglishMessageUSA = "brama WACCA S"
+KoreanMessage = "베이직 게이트"
+
+[Sugoroku_Name_001]
+JapaneseMessage = "【復刻】「ホロライブ × WACCA」イベントゲート"
+EnglishMessageUSA = "brama 【Rerun】[Hololive × WACCA]"
+KoreanMessage = "【복각】 「홀로라이브 × WACCA」 이벤트 게이트"
+
+[Sugoroku_Name_002]
+JapaneseMessage = "「東方風神録 × WACCA」イベントゲート"
+EnglishMessageUSA = "brama  [Touhou MoF × WACCA]"
+KoreanMessage = "「동방풍신록 × WACCA」 이벤트 게이트"
+
+[Sugoroku_Name_003]
+JapaneseMessage = "【復刻】「グルーヴコースター × WACCA」イベントゲート"
+EnglishMessageUSA = "brama 【Rerun】[Groove Coaster × WACCA]"
+KoreanMessage = "【복각】 「그루브 코스터 × WACCA」 이벤트 게이트"
+
+[Sugoroku_Name_004]
+JapaneseMessage = "「ブレンド・S × WACCA」イベントゲート"
+EnglishMessageUSA = "brama [BLEND・S × WACCA]"
+KoreanMessage = "「블렌드·S × WACCA」 이벤트 게이트"
+
+[Sugoroku_Name_005]
+JapaneseMessage = "「タノシーコロシアム」ゲート"
+EnglishMessageUSA = "brama[TANO*C Colosseum]"
+KoreanMessage = "「타노시 콜로세움」게이트"
+
+[Sugoroku_Name_006]
+JapaneseMessage = "WACCA Lily ゲート"
+EnglishMessageUSA = "brama WACCA Lily"
+KoreanMessage = "베이직 게이트"
+
+[Sugoroku_Name_007]
+JapaneseMessage = "「プリティーシリーズ × WACCA」イベントゲート"
+EnglishMessageUSA = "brama [Pretty Series × WACCA]"
+KoreanMessage = "「프리티 시리즈 × WACCA」 이벤트 게이트"
+
+[Sugoroku_Name_008]
+JapaneseMessage = "「東方風神録 × WACCA」リニューアルイベントゲート"
+EnglishMessageUSA = "brama [Touhou MoF × WACCA] Renewal"
+KoreanMessage = "「동방풍신록 × WACCA」 리뉴얼 이벤트 게이트"
+
+[Sugoroku_Name_009]
+JapaneseMessage = "「ダンまちⅢ × WACCA」イベントゲート"
+EnglishMessageUSA = "brama [Danmachi Ⅲ × WACCA] "
+KoreanMessage = "「던만추 Ⅲ × WACCA」 이벤트 게이트"
+
+[Sugoroku_Name_010]
+JapaneseMessage = "「ホロライブ × WACCA」第2弾イベントゲート"
+EnglishMessageUSA = "brama II [Hololive × WACCA]"
+KoreanMessage = "「홀로라이브 × WACCA」 제 2 탄 이벤트 게이트"
+
+[Sugoroku_Name_011]
+JapaneseMessage = "「グルーヴコースター × WACCA」第2弾イベントゲート"
+EnglishMessageUSA = "brama II [Groove Coaster × WACCA]"
+KoreanMessage = "「그루브 코스터 × WACCA」 제 2 탄 이벤트 게이트"
+
+[Sugoroku_Name_012]
+JapaneseMessage = "エクストラゲート"
+EnglishMessageUSA = "brama dodatkowa"
+KoreanMessage = "엑스트라 게이트"
+
+[Sugoroku_Name_013]
+JapaneseMessage = "WACCA Lily R ゲート"
+EnglishMessageUSA = "brama WACCA Lily R"
+KoreanMessage = "WACCA Lily R 게이트"
+
+[Sugoroku_Name_014]
+JapaneseMessage = "「Lanota × WACCA」イベントゲート"
+EnglishMessageUSA = "brama [Lanota × WACCA]"
+KoreanMessage = "「Lanota × WACCA」 이벤트 게이트"
+
+[Sugoroku_Name_015]
+JapaneseMessage = "「東方紅魔郷 × WACCA」イベントゲート"
+EnglishMessageUSA = "brama [Touhou ESD × WACCA]"
+KoreanMessage = "「동방홍마향 × WACCA」 이벤트 게이트"
+
+[Sugoroku_Name_016]
+JapaneseMessage = "「D4DJ Groovy Mix × WACCA」イベントゲート"
+EnglishMessageUSA = "brama [D4DJ Groovy Mix × WACCA]"
+KoreanMessage = "「D4DJ Groovy Mix × WACCA」 이벤트 게이트"
+
+[Sugoroku_Name_017]
+JapaneseMessage = "「アズールレーン × WACCA」イベントゲート"
+EnglishMessageUSA = "brama [Azur Lane × WACCA]"
+KoreanMessage = "「벽람항로 × WACCA」 이벤트 게이트"
+
+[Sugoroku_Name_018]
+JapaneseMessage = "エクストラゲート2"
+EnglishMessageUSA = "brama dodatkowa II"
+KoreanMessage = "엑스트라 게이트 2"
+
+[Sugoroku_Name_019]
+JapaneseMessage = "WACCA Reverse ゲート"
+EnglishMessageUSA = "brama WACCA Reverse"
+KoreanMessage = "WACCA Reverse 게이트"
+
+[Sugoroku_Name_020]
+JapaneseMessage = "「Arcaea × WACCA」イベントゲート"
+EnglishMessageUSA = "brama [Arcaea × WACCA]"
+KoreanMessage = "「Arcaea × WACCA」 이벤트 게이트"
+
+[Sugoroku_Name_021]
+JapaneseMessage = "「TANO*C EX*Stream」イベントゲート"
+EnglishMessageUSA = "brama [TANO*C EX*Stream]"
+KoreanMessage = "「TANO*C EX*Stream」 이벤트 게이트"
+
+[Sugoroku_Name_022]
+JapaneseMessage = "「Muse Dash × WACCA」イベントゲート"
+EnglishMessageUSA = "brama [Muse Dash × WACCA]"
+KoreanMessage = "「Muse Dash × WACCA」 이벤트 게이트"
+
+[Sugoroku_Name_023]
+JapaneseMessage = "エクストラゲート3"
+EnglishMessageUSA = "brama dodatkowa III"
+KoreanMessage = "엑스트라 게이트 3"
+
+[Sugoroku_Mes_000]
+JapaneseMessage = "次のアイテムまで"
+EnglishMessageUSA = "Do następnego Itemu"
+KoreanMessage = "다음 아이템까지"
+
+[Sugoroku_Mes_001]
+JapaneseMessage = "残り"
+EnglishMessageUSA = "Pozostało"
+KoreanMessage = "잔여"
+
+[Sugoroku_Mes_002]
+JapaneseMessage = "ポイント"
+EnglishMessageUSA = "Punktów"
+KoreanMessage = "포인트"
+
+[Sugoroku_Mes_003]
+JapaneseMessage = "今日もWACCAをプレイ"
+EnglishMessageUSA = "Zagraj w WACCA dziśaj"
+KoreanMessage = "오늘도 WACCA를 플레이"
+
+[Sugoroku_Mes_004]
+JapaneseMessage = "楽曲スコア"
+EnglishMessageUSA = "wynik piosenki"
+KoreanMessage = "악곡 스코어"
+
+[Sugoroku_Mes_005]
+JapaneseMessage = "フルコンボ"
+EnglishMessageUSA = "Full Combo"
+KoreanMessage = "풀 콤보"
+
+[Sugoroku_Mes_006]
+JapaneseMessage = "Missless以上でクリア"
+EnglishMessageUSA = "Missless+ Clear" # Missless lub wyżej
+KoreanMessage = "Missless 이상으로 클리어"
+
+[Sugoroku_Mes_007]
+JapaneseMessage = "マルチプレイボーナス"
+EnglishMessageUSA = "Multiplayer Bonus"
+KoreanMessage = "멀티 플레이 보너스"
+
+[Sugoroku_Mes_008]
+JapaneseMessage = "課題曲プレイボーナス"
+EnglishMessageUSA = "Task Song Bonus"
+KoreanMessage = "과제곡 플레이 보너스"
+
+[Sugoroku_Mes_009]
+JapaneseMessage = "ブーストバッジボーナス"
+EnglishMessageUSA = "Boost Badge Bonus"
+KoreanMessage = "부스트 배지 보너스"
+
+[Sugoroku_Mes_010]
+JapaneseMessage = "VIPメンバーボーナス"
+EnglishMessageUSA = "VIP Member Bonus"
+KoreanMessage = "VIP 멤버 보너스"
+
+[Sugoroku_Mes_011]
+JapaneseMessage = "合計"
+EnglishMessageUSA = "Total"
+KoreanMessage = "합계"
+
+[Sugoroku_Mes_012]
+JapaneseMessage = "ポイント獲得"
+EnglishMessageUSA = "Points Earned"
+KoreanMessage = "포인트 획득"
+
+[Gate_Tutorial_Mes_00]
+JapaneseMessage = """ゲート画面では楽曲や称号などを獲得することができます。
+プレイ結果に応じてゲートを進めるためのポイントが手に入ります。"""
+EnglishMessageUSA = """Na ekranie bramy możesz zdobywać utwory, tytuły itp.
+W zależności od wyników gry otrzymasz punkty pozwalające awansować bramę na wyższy poziom."""
+KoreanMessage = """게이트 화면에서는 악곡이나 칭호 등을 획득할 수 있습니다.
+플레이 결과에 따라 게이트를 진행하기 위한 포인트를 얻을 수 있습니다."""
+
+[Gate_Select_Tutorial_Mes_00]
+JapaneseMessage = """楽曲プレイ後に進むゲートを
+選択できます。
+ゲートによって獲得できる楽曲や
+称号が異なります。"""
+EnglishMessageUSA = """Wybierz bramę
+przez którą przejdziesz po zagraniu piosenki.
+Różne bramy pozwalają poznać
+inne utwory i tytuły."""
+KoreanMessage = """악곡 플레이 후에 진행할 게이트를
+선택할 수 있습니다.
+게이트에 따라 획득할 수 있는 악곡이나
+칭호가 다릅니다."""
+
+[Sugoroku_Title]
+JapaneseMessage = "ゲート"
+EnglishMessageUSA = "Brama"
+KoreanMessage = "게이트"
+
+[Sugoroku_Mes_013]
+JapaneseMessage = "次のアイテムまで"
+EnglishMessageUSA = "Do następnego Itemu"
+KoreanMessage = "다음 아이템까지"
+
+[Sugoroku_Mes_014]
+JapaneseMessage = "Gate"
+EnglishMessageUSA = false
+KoreanMessage = false
+
+[Sugoroku_Mes_015]
+JapaneseMessage = """Next
+Gate!!"""
+EnglishMessageUSA = false
+KoreanMessage = false
+
+[Sugoroku_Error_Mes_00]
+JapaneseMessage = "通信に失敗しました"
+EnglishMessageUSA = "Wystąpił błąd komunikacji."
+KoreanMessage = "통신에 실패하였습니다."
+
+[Sugoroku_Mes_016]
+JapaneseMessage = "<NUM>曲目まとめ"
+EnglishMessageUSA = "Song <NUM> Summary"
+KoreanMessage = "<NUM>곡째 정리"
+
+[Sugoroku_Mes_017]
+JapaneseMessage = "ミッションクリアボーナス"
+EnglishMessageUSA = "Mission Clear Bonus"
+KoreanMessage = "미션 클리어 보너스"
+
+[Sugoroku_Mission_00]
+JapaneseMessage = "Mission発生中！！"
+EnglishMessageUSA = "Misja W Toku!!"
+KoreanMessage = "Mission 발생중！！"
+
+[Sugoroku_Mission_01]
+JapaneseMessage = """上記楽曲を<Difficulty>以上
+<ClearRate>で<ClearType>"""
+EnglishMessageUSA = """Na <Difficulty> lub wyższy poziom trudności
+<ClearType><ClearRate>."""
+KoreanMessage = """위 악곡을 <Difficulty> 이상
+<ClearRate>(으)로 <ClearType>"""
+
+[Sugoroku_Mission_Difficulty_00]
+JapaneseMessage = "NORMAL"
+EnglishMessageUSA = false
+KoreanMessage = false
+
+[Sugoroku_Mission_Difficulty_01]
+JapaneseMessage = "HARD"
+EnglishMessageUSA = false
+KoreanMessage = false
+
+[Sugoroku_Mission_Difficulty_02]
+JapaneseMessage = "EXPERT"
+EnglishMessageUSA = false
+KoreanMessage = false
+
+[Sugoroku_Mission_Difficulty_03]
+JapaneseMessage = "INFERNO"
+EnglishMessageUSA = false
+KoreanMessage = false
+
+[Sugoroku_Mission_Clear_Rate_00]
+JapaneseMessage = false
+EnglishMessageUSA = false
+KoreanMessage = false
+
+[Sugoroku_Mission_Clear_Rate_01]
+JapaneseMessage = "クリアレートD以上"
+EnglishMessageUSA = " i uzyskać ocenę D lub wyższą"
+KoreanMessage = "클리어 레이트 D 이상"
+
+[Sugoroku_Mission_Clear_Rate_02]
+JapaneseMessage = "クリアレートC以上"
+EnglishMessageUSA = " iuzyskać ocenę C lub wyższą"
+KoreanMessage = "클리어 레이트 C 이상"
+
+[Sugoroku_Mission_Clear_Rate_03]
+JapaneseMessage = "クリアレートB以上"
+EnglishMessageUSA = " i uzyskać ocenę B lub wyższą"
+KoreanMessage = "클리어 레이트 B 이상"
+
+[Sugoroku_Mission_Clear_Rate_04]
+JapaneseMessage = "クリアレートA以上"
+EnglishMessageUSA = " i uzyskać ocenę A lub wyższą"
+KoreanMessage = "클리어 레이트 A 이상"
+
+[Sugoroku_Mission_Clear_Rate_05]
+JapaneseMessage = "クリアレートAA以上"
+EnglishMessageUSA = " i uzyskać ocenę AA lub wyższą"
+KoreanMessage = "클리어 레이트 AA 이상"
+
+[Sugoroku_Mission_Clear_Rate_06]
+JapaneseMessage = "クリアレートAAA以上"
+EnglishMessageUSA = " i uzyskać ocenę AAA lub wyższą"
+KoreanMessage = "클리어 레이트 AAA 이상"
+
+[Sugoroku_Mission_Clear_Rate_07]
+JapaneseMessage = "クリアレートS以上"
+EnglishMessageUSA = " i uzyskać ocenę S lub wyższą"
+KoreanMessage = "클리어 레이트 S 이상"
+
+[Sugoroku_Mission_Clear_Rate_08]
+JapaneseMessage = "クリアレートSS以上"
+EnglishMessageUSA = " i uzyskać ocenę SS lub wyższą"
+KoreanMessage = "클리어 레이트 SS 이상"
+
+[Sugoroku_Mission_Clear_Rate_09]
+JapaneseMessage = "クリアレートSSS以上"
+EnglishMessageUSA = " i uzyskać ocenę SSS lub wyższą"
+KoreanMessage = "클리어 레이트 SSS 이상"
+
+[Sugoroku_Mission_Clear_Rate_10]
+JapaneseMessage = "クリアレートMASTER"
+EnglishMessageUSA = " i uzyskać ocenę MASTER"
+KoreanMessage = "클리어 레이트 MASTER"
+
+[Sugoroku_Mission_Clear_Type_00]
+JapaneseMessage = "プレイする"
+EnglishMessageUSA = "zagraj piosenke"
+KoreanMessage = "플레이한다"
+
+[Sugoroku_Mission_Clear_Type_01]
+JapaneseMessage = "クリアする"
+EnglishMessageUSA = "zalicz piosenke"
+KoreanMessage = "클리어한다"
+
+[Sugoroku_Mission_Mes_00]
+JapaneseMessage = "Punkty Bramy"
+EnglishMessageUSA = false
+KoreanMessage = false
+
+[Sugoroku_Mission_Mes_01]
+JapaneseMessage = "獲得！"
+EnglishMessageUSA = "Zdobyte!"
+KoreanMessage = "획득!"
+
+[Sugoroku_Mes_018]
+JapaneseMessage = "獲得量ブーストボーナス"
+EnglishMessageUSA = "Boost Bonus"
+KoreanMessage = "획득량 부스트 보너스"
+
+[Sugoroku_Mission_Mes_02]
+JapaneseMessage = """すでに所持済みのアイテムのため、
+ＲＰを獲得しました。"""
+EnglishMessageUSA = """Ponieważ posiadasz już ten item,
+zamiast tego uzyskano RP."""
+KoreanMessage = """이미 소지하고 있는 아이템입니다.
+RP를 획득했습니다."""
+
+[Sugoroku_Mission_Mes_03]
+JapaneseMessage = "ＭＩＳＳＩＯＮ　ＣＬＥＡＲ"
+EnglishMessageUSA = false
+KoreanMessage = false

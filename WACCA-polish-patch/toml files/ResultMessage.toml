@@ -1,0 +1,50 @@
+[RESULT_MESSAGE_TRACK]
+JapaneseMessage = "<Number>曲目"
+EnglishMessageUSA = "Track <Number>"
+KoreanMessage = "<Number>곡째"
+
+[RESULT_MESSAGE_MUSIC_SAVE_ERROR]
+JapaneseMessage = """通信が切断されました。
+Aimeカードを使用している場合、
+データの保存に失敗した可能性があります。"""
+EnglishMessageUSA = """Communication disconnected.
+If you are using an Aime card,
+data saving may have failed."""
+KoreanMessage = """통신이 중단되었습니다.
+Aime를 사용하고 있는 경우
+데이터 저장에 실패했을 가능성이 있습니다."""
+
+[RESULT_MESSAGE_PLAY_DATA_SAVE_ERROR]
+JapaneseMessage = "データの保存に失敗しました。"
+EnglishMessageUSA = "Failed to save data."
+KoreanMessage = "데이터 저장에 실패하였습니다."
+
+[RESULT_MESSAGE_MY_BAST]
+JapaneseMessage = "ＭＹ ＢＥＳＴ"
+EnglishMessageUSA = false
+KoreanMessage = false
+
+[RESULT_MESSAGE_SCORE_DIFF_PLUS]
+JapaneseMessage = "＋<NUMBER>"
+EnglishMessageUSA = false
+KoreanMessage = false
+
+[RESULT_MESSAGE_SCORE_DIFF_MINUS]
+JapaneseMessage = "－<NUMBER>"
+EnglishMessageUSA = false
+KoreanMessage = false
+
+[RESULT_MESSAGE_RATE_LABEL]
+JapaneseMessage = "Ｒａｔｅ："
+EnglishMessageUSA = false
+KoreanMessage = false
+
+[RESULT_MESSAGE_RNOTES]
+JapaneseMessage = "Ｒノーツ"
+EnglishMessageUSA = "R-Notes"
+KoreanMessage = "R 노트"
+
+[RESULT_MESSAGE_RATE]
+JapaneseMessage = "取得率"
+EnglishMessageUSA = "Rate"
+KoreanMessage = "취득률"

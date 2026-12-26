@@ -1,0 +1,217 @@
+[SYMBOL_COLOR_NAME_001]
+JapaneseMessage = "デフォルトカラー"
+EnglishMessageUSA = "Default Color"
+KoreanMessage = false
+
+[SYMBOL_COLOR_ACQUISITION_WAY_0001]
+JapaneseMessage = "最初から所持"
+EnglishMessageUSA = "Obtained from the start."
+KoreanMessage = "처음부터 소지"
+
+[SYMBOL_COLOR_NAME_002]
+JapaneseMessage = "ＡＬｉＣＥレッド"
+EnglishMessageUSA = "ALiCE Red"
+KoreanMessage = false
+
+[SYMBOL_COLOR_ACQUISITION_WAY_0002]
+JapaneseMessage = "REDALiCE 楽曲を20 回プレイ"
+EnglishMessageUSA = "Play songs by REDALiCE 20 times."
+KoreanMessage = "REDALiCE 악곡을 20회 플레이"
+
+[SYMBOL_COLOR_NAME_004]
+JapaneseMessage = "ＥＸバイオレット"
+EnglishMessageUSA = "EX Violet"
+KoreanMessage = false
+
+[SYMBOL_COLOR_ACQUISITION_WAY_0004]
+JapaneseMessage = "EXPERT を80 回クリア"
+EnglishMessageUSA = "Clear 80 songs on EXPERT."
+KoreanMessage = "EXPERT를 80회 플레이"
+
+[SYMBOL_COLOR_NAME_005]
+JapaneseMessage = "ＨＡオレンジ"
+EnglishMessageUSA = "HA Orange"
+KoreanMessage = false
+
+[SYMBOL_COLOR_ACQUISITION_WAY_0005]
+JapaneseMessage = "HARD 以上でFull Comboを50 回達成"
+EnglishMessageUSA = "Obtain 50 Full Combos on HARD or higher."
+KoreanMessage = "HARD 이상에서 Full Combo를 50회 달성"
+
+[SYMBOL_COLOR_NAME_006]
+JapaneseMessage = "カラフルアーチ"
+EnglishMessageUSA = "Colorful Arch"
+KoreanMessage = false
+
+[SYMBOL_COLOR_ACQUISITION_WAY_0006]
+JapaneseMessage = "プレイヤーレベルを11 にする"
+EnglishMessageUSA = "Reach Player Level 11."
+KoreanMessage = "플레이어 레벨이 11이 된다."
+
+[SYMBOL_COLOR_NAME_007]
+JapaneseMessage = "A.I.ピンク"
+EnglishMessageUSA = "A.I. Pink"
+KoreanMessage = false
+
+[SYMBOL_COLOR_ACQUISITION_WAY_0007]
+JapaneseMessage = """Kizuna AI  × WACCA イベント開催中に
+Kizuna AI の楽曲を全てプレイ"""
+EnglishMessageUSA = """Play all songs by Kizuna AI during the
+[Kizuna AI × WACCA] event."""
+KoreanMessage = false
+
+[SYMBOL_COLOR_NAME_008]
+JapaneseMessage = "リバースカラー"
+EnglishMessageUSA = "Reverse Color"
+KoreanMessage = false
+
+[SYMBOL_COLOR_ACQUISITION_WAY_0008]
+JapaneseMessage = """｢WACCA S ゲート｣
+達成報酬"""
+EnglishMessageUSA = """[WACCA S Gate]
+reward."""
+KoreanMessage = """WACCA S
+｢베이직 게이트｣달성 보수"""
+
+[SYMBOL_COLOR_NAME_009]
+JapaneseMessage = "リリィカラー"
+EnglishMessageUSA = "Lily Color"
+KoreanMessage = false
+
+[SYMBOL_COLOR_ACQUISITION_WAY_0009]
+JapaneseMessage = "最初から所持"
+EnglishMessageUSA = "Obtained from the start."
+KoreanMessage = "처음부터 소지"
+
+[SYMBOL_COLOR_NAME_010]
+JapaneseMessage = "Gold Rushイエロー"
+EnglishMessageUSA = "Gold Rush Yellow"
+KoreanMessage = false
+
+[SYMBOL_COLOR_ACQUISITION_WAY_0010]
+JapaneseMessage = "VIP継続特典"
+EnglishMessageUSA = "VIP renewal bonus."
+KoreanMessage = "VIP 연속 특전"
+
+[SYMBOL_COLOR_NAME_011]
+JapaneseMessage = "SSRピンク"
+EnglishMessageUSA = "SSR Pink"
+KoreanMessage = false
+
+[SYMBOL_COLOR_ACQUISITION_WAY_0011]
+JapaneseMessage = "｢リリィボックス｣から獲得"
+EnglishMessageUSA = "Obtained from [Lily Box]."
+KoreanMessage = "｢릴리 박스｣에서 획득"
+
+[SYMBOL_COLOR_NAME_012]
+JapaneseMessage = "トリコロール"
+EnglishMessageUSA = "Tricolor"
+KoreanMessage = false
+
+[SYMBOL_COLOR_ACQUISITION_WAY_0012]
+JapaneseMessage = "レーティング値400達成"
+EnglishMessageUSA = "Reach a rating of 400."
+KoreanMessage = "레이팅 값 400 달성"
+
+[SYMBOL_COLOR_NAME_013]
+JapaneseMessage = "とぱぞグリーン"
+EnglishMessageUSA = "Topaz Green"
+KoreanMessage = false
+
+[SYMBOL_COLOR_ACQUISITION_WAY_0013]
+JapaneseMessage = "t+pazolite 楽曲を20回プレイ"
+EnglishMessageUSA = "Play songs by t+pazolite 20 times."
+KoreanMessage = "t+pazolite 악곡을 20회 플레이"
+
+[SYMBOL_COLOR_NAME_014]
+JapaneseMessage = "ディープパープル"
+EnglishMessageUSA = "Deep Purple"
+KoreanMessage = false
+
+[SYMBOL_COLOR_ACQUISITION_WAY_0014]
+JapaneseMessage = "｢アールボックス｣から獲得"
+EnglishMessageUSA = "Obtained from [R Box]."
+KoreanMessage = "｢알 박스｣에서 획득"
+
+[SYMBOL_COLOR_NAME_015]
+JapaneseMessage = "友情レッド"
+EnglishMessageUSA = "Friendship Red"
+KoreanMessage = false
+
+[SYMBOL_COLOR_ACQUISITION_WAY_0015]
+JapaneseMessage = "フレンドのスコア表示を2人設定する"
+EnglishMessageUSA = false
+KoreanMessage = "프렌드 스코어 표시를 2명 설정한다"
+
+[SYMBOL_COLOR_NAME_016]
+JapaneseMessage = "ダークネス"
+EnglishMessageUSA = "Darkness"
+KoreanMessage = false
+
+[SYMBOL_COLOR_ACQUISITION_WAY_0016]
+JapaneseMessage = """難易度INFERNOで
+レートSS以上を10回達成"""
+EnglishMessageUSA = """Obtain an SS or higher
+on INFERNO difficulty 10 times."""
+KoreanMessage = """난이도 INFERNO로
+레이트 SS 이상 10회 달성"""
+
+[SYMBOL_COLOR_NAME_017]
+JapaneseMessage = "トロピカル"
+EnglishMessageUSA = "Tropical"
+KoreanMessage = false
+
+[SYMBOL_COLOR_ACQUISITION_WAY_0017]
+JapaneseMessage = "VIP継続特典"
+EnglishMessageUSA = "VIP renewal bonus."
+KoreanMessage = "VIP 연속 특전"
+
+[SYMBOL_COLOR_NAME_018]
+JapaneseMessage = "ルーンカラー"
+EnglishMessageUSA = "Luin Color"
+KoreanMessage = false
+
+[SYMBOL_COLOR_ACQUISITION_WAY_0018]
+JapaneseMessage = "最初から所持"
+EnglishMessageUSA = "Obtained from the start."
+KoreanMessage = "처음부터 소지"
+
+[SYMBOL_COLOR_NAME_019]
+JapaneseMessage = "USAOムラサキ"
+EnglishMessageUSA = "USAO Murasaki"
+KoreanMessage = false
+
+[SYMBOL_COLOR_ACQUISITION_WAY_0019]
+JapaneseMessage = "USAO 楽曲を20回プレイ"
+EnglishMessageUSA = "Play songs by USAO 20 times."
+KoreanMessage = "USAO 악곡을 20회 플레이"
+
+[SYMBOL_COLOR_NAME_020]
+JapaneseMessage = "Genkiサン"
+EnglishMessageUSA = "Genki Sun"
+KoreanMessage = false
+
+[SYMBOL_COLOR_ACQUISITION_WAY_0020]
+JapaneseMessage = "DJ Genki 楽曲を20回プレイ"
+EnglishMessageUSA = "Play songs by DJ Genki 20 times."
+KoreanMessage = "DJ Genki 악곡을 20회 플레이"
+
+[SYMBOL_COLOR_NAME_021]
+JapaneseMessage = "フラワー"
+EnglishMessageUSA = "Flower"
+KoreanMessage = false
+
+[SYMBOL_COLOR_ACQUISITION_WAY_0021]
+JapaneseMessage = "｢リバースボックス｣から獲得"
+EnglishMessageUSA = "Obtained from [Reverse Box]."
+KoreanMessage = "｢리버스 박스｣에서 획득"
+
+[SYMBOL_COLOR_NAME_022]
+JapaneseMessage = "ネイチャー"
+EnglishMessageUSA = "Nature"
+KoreanMessage = false
+
+[SYMBOL_COLOR_ACQUISITION_WAY_0022]
+JapaneseMessage = "VIP継続特典"
+EnglishMessageUSA = "VIP renewal bonus."
+KoreanMessage = "VIP 연속 특전"

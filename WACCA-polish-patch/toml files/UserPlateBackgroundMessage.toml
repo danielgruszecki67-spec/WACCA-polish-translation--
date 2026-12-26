@@ -1,0 +1,666 @@
+[USER_PLATE_BG_NAME_001]
+JapaneseMessage = "デフォルト"
+EnglishMessageUSA = "Default"
+KoreanMessage = false
+
+[USER_PLATE_BG_MES_001]
+JapaneseMessage = "最初から所持"
+EnglishMessageUSA = "Obtained from the start."
+KoreanMessage = "처음부터 소지"
+
+[USER_PLATE_BG_NAME_002]
+JapaneseMessage = "エリザベス"
+EnglishMessageUSA = "Elizabeth"
+KoreanMessage = false
+
+[USER_PLATE_BG_MES_002]
+JapaneseMessage = """｢WACCA Lily ゲート｣
+達成報酬"""
+EnglishMessageUSA = """[WACCA Lily Gate]
+reward."""
+KoreanMessage = """WACCA Lily
+｢베이직 게이트｣
+달성 보수"""
+
+[USER_PLATE_BG_NAME_003]
+JapaneseMessage = "リリィ"
+EnglishMessageUSA = "Lily"
+KoreanMessage = false
+
+[USER_PLATE_BG_MES_003]
+JapaneseMessage = """｢WACCA Lily ゲート｣
+達成報酬"""
+EnglishMessageUSA = """[WACCA Lily Gate]
+reward."""
+KoreanMessage = """WACCA Lily
+｢베이직 게이트｣
+달성 보수"""
+
+[USER_PLATE_BG_NAME_004]
+JapaneseMessage = "リッチ"
+EnglishMessageUSA = "Rich"
+KoreanMessage = false
+
+[USER_PLATE_BG_MES_004]
+JapaneseMessage = "VIP継続特典"
+EnglishMessageUSA = "VIP renewal bonus."
+KoreanMessage = "VIP 연속 특전"
+
+[USER_PLATE_BG_NAME_005]
+JapaneseMessage = "プリティーリズム・レインボーライブ"
+EnglishMessageUSA = "Pretty Rhythm: Rainbow Live"
+KoreanMessage = false
+
+[USER_PLATE_BG_MES_005]
+JapaneseMessage = """「プリティーシリーズ × WACCA」
+イベントゲート達成報酬"""
+EnglishMessageUSA = """[Pretty Series x WACCA]
+Event Gate reward."""
+KoreanMessage = """「프리티 시리즈 × WACCA」
+이벤트 게이트 달성 보수"""
+
+[USER_PLATE_BG_NAME_006]
+JapaneseMessage = "プリパラ"
+EnglishMessageUSA = "PriPara"
+KoreanMessage = false
+
+[USER_PLATE_BG_MES_006]
+JapaneseMessage = """「プリティーシリーズ × WACCA」
+イベントゲート達成報酬"""
+EnglishMessageUSA = """[Pretty Series x WACCA]
+Event Gate reward."""
+KoreanMessage = """「프리티 시리즈 × WACCA」
+이벤트 게이트 달성 보수"""
+
+[USER_PLATE_BG_NAME_007]
+JapaneseMessage = "キラッとプリ☆チャン"
+EnglishMessageUSA = "Kiratto Pri☆Chan"
+KoreanMessage = false
+
+[USER_PLATE_BG_MES_007]
+JapaneseMessage = """「プリティーシリーズ × WACCA」
+イベントゲート達成報酬"""
+EnglishMessageUSA = """[Pretty Series x WACCA]
+Event Gate reward."""
+KoreanMessage = """「프리티 시리즈 × WACCA」
+이벤트 게이트 달성 보수"""
+
+[USER_PLATE_BG_NAME_008]
+JapaneseMessage = "ヘスティア"
+EnglishMessageUSA = "Hestia"
+KoreanMessage = false
+
+[USER_PLATE_BG_MES_008]
+JapaneseMessage = """「ダンまちⅢ × WACCA」
+イベントゲート達成報酬"""
+EnglishMessageUSA = """[Danmachi III x WACCA]
+Event Gate reward."""
+KoreanMessage = """「던만추 Ⅲ × WACCA」
+이벤트 게이트 달성 보수"""
+
+[USER_PLATE_BG_NAME_009]
+JapaneseMessage = "アイズ・ヴァレンシュタイン"
+EnglishMessageUSA = "Ais Wallenstein"
+KoreanMessage = false
+
+[USER_PLATE_BG_MES_009]
+JapaneseMessage = """「ダンまちⅢ × WACCA」
+イベントゲート達成報酬"""
+EnglishMessageUSA = """[Danmachi III x WACCA]
+Event Gate reward."""
+KoreanMessage = """「던만추 Ⅲ × WACCA」
+이벤트 게이트 달성 보수"""
+
+[USER_PLATE_BG_NAME_010]
+JapaneseMessage = "早苗"
+EnglishMessageUSA = "Sanae"
+KoreanMessage = false
+
+[USER_PLATE_BG_MES_010]
+JapaneseMessage = """「東方風神録 × WACCA」リニューアル
+イベントステージアップ達成報酬"""
+EnglishMessageUSA = """[Touhou MoF × WACCA] Renewal
+event Stage Up reward."""
+KoreanMessage = """「동방풍신록 × WACCA」 리뉴얼
+이벤트 스테이지 업
+달성 보수"""
+
+[USER_PLATE_BG_NAME_011]
+JapaneseMessage = "兎田ぺこら"
+EnglishMessageUSA = "Usada Pekora"
+KoreanMessage = false
+
+[USER_PLATE_BG_MES_011]
+JapaneseMessage = """「ホロライブ × WACCA」第2弾
+イベントゲート達成報酬"""
+EnglishMessageUSA = """[Hololive × WACCA] Round 2
+Event Gate reward."""
+KoreanMessage = """「홀로라이브 × WACCA」 제 2 탄
+이벤트 게이트 달성 보수"""
+
+[USER_PLATE_BG_NAME_012]
+JapaneseMessage = "さくらみこ"
+EnglishMessageUSA = "Sakura Miko"
+KoreanMessage = false
+
+[USER_PLATE_BG_MES_012]
+JapaneseMessage = """「ホロライブ × WACCA」第2弾
+イベントゲート達成報酬"""
+EnglishMessageUSA = """[Hololive × WACCA] Round 2
+Event Gate reward."""
+KoreanMessage = """「홀로라이브 × WACCA」 제 2 탄
+이벤트 게이트 달성 보수"""
+
+[USER_PLATE_BG_NAME_013]
+JapaneseMessage = "白上フブキ"
+EnglishMessageUSA = "Shirakami Fubuki"
+KoreanMessage = false
+
+[USER_PLATE_BG_MES_013]
+JapaneseMessage = """「ホロライブ × WACCA」第2弾
+イベントゲート達成報酬"""
+EnglishMessageUSA = """[Hololive × WACCA] Round 2
+Event Gate reward."""
+KoreanMessage = """「홀로라이브 × WACCA」 제 2 탄
+이벤트 게이트 달성 보수"""
+
+[USER_PLATE_BG_NAME_014]
+JapaneseMessage = "星街すいせい"
+EnglishMessageUSA = "Hoshimachi Suisei"
+KoreanMessage = false
+
+[USER_PLATE_BG_MES_014]
+JapaneseMessage = """「ホロライブ × WACCA」第2弾
+イベントゲート達成報酬"""
+EnglishMessageUSA = """[Hololive × WACCA] Round 2
+Event Gate reward."""
+KoreanMessage = """「홀로라이브 × WACCA」 제 2 탄
+이벤트 게이트 달성 보수"""
+
+[USER_PLATE_BG_NAME_015]
+JapaneseMessage = "ときのそら"
+EnglishMessageUSA = false
+KoreanMessage = false
+
+[USER_PLATE_BG_MES_015]
+JapaneseMessage = """「ホロライブ × WACCA」
+イベントゲート達成報酬"""
+EnglishMessageUSA = false
+KoreanMessage = """「홀로라이브 × WACCA」
+이벤트 게이트 달성 보수"""
+
+[USER_PLATE_BG_NAME_016]
+JapaneseMessage = "AZKi"
+EnglishMessageUSA = false
+KoreanMessage = false
+
+[USER_PLATE_BG_MES_016]
+JapaneseMessage = """「ホロライブ × WACCA」
+イベントゲート達成報酬"""
+EnglishMessageUSA = false
+KoreanMessage = """「홀로라이브 × WACCA」
+이벤트 게이트 달성 보수"""
+
+[USER_PLATE_BG_NAME_017]
+JapaneseMessage = "セイネ"
+EnglishMessageUSA = false
+KoreanMessage = false
+
+[USER_PLATE_BG_MES_017]
+JapaneseMessage = """「グルーヴコースター × WACCA」第2弾
+イベントゲート達成報酬"""
+EnglishMessageUSA = false
+KoreanMessage = """「그루브 코스터 × WACCA」 제 2 탄
+이벤트 게이트 달성 보수"""
+
+[USER_PLATE_BG_NAME_018]
+JapaneseMessage = "特盛えりざべす"
+EnglishMessageUSA = false
+KoreanMessage = false
+
+[USER_PLATE_BG_MES_018]
+JapaneseMessage = "VIP継続特典"
+EnglishMessageUSA = "VIP renewal bonus."
+KoreanMessage = "VIP 연속 특전"
+
+[USER_PLATE_BG_NAME_019]
+JapaneseMessage = "ふぃーばー"
+EnglishMessageUSA = false
+KoreanMessage = false
+
+[USER_PLATE_BG_MES_019]
+JapaneseMessage = "｢アールボックス｣から獲得"
+EnglishMessageUSA = false
+KoreanMessage = "｢알 박스｣에서 획득"
+
+[USER_PLATE_BG_NAME_020]
+JapaneseMessage = "Spring"
+EnglishMessageUSA = false
+KoreanMessage = false
+
+[USER_PLATE_BG_MES_020]
+JapaneseMessage = """｢WACCA Lily R ゲート｣
+達成報酬"""
+EnglishMessageUSA = """[WACCA Lily R Gate]
+reward."""
+KoreanMessage = """｢WACCA Lily R 게이트｣
+달성 보수"""
+
+[USER_PLATE_BG_NAME_021]
+JapaneseMessage = "Summer"
+EnglishMessageUSA = false
+KoreanMessage = false
+
+[USER_PLATE_BG_MES_021]
+JapaneseMessage = """｢WACCA Lily R ゲート｣
+達成報酬"""
+EnglishMessageUSA = """[WACCA Lily R Gate]
+reward."""
+KoreanMessage = """｢WACCA Lily R 게이트｣
+달성 보수"""
+
+[USER_PLATE_BG_NAME_022]
+JapaneseMessage = "Autumn"
+EnglishMessageUSA = false
+KoreanMessage = false
+
+[USER_PLATE_BG_MES_022]
+JapaneseMessage = """｢WACCA Lily R ゲート｣
+達成報酬"""
+EnglishMessageUSA = """[WACCA Lily R Gate]
+reward."""
+KoreanMessage = """｢WACCA Lily R 게이트｣
+달성 보수"""
+
+[USER_PLATE_BG_NAME_023]
+JapaneseMessage = "Winter"
+EnglishMessageUSA = false
+KoreanMessage = false
+
+[USER_PLATE_BG_MES_023]
+JapaneseMessage = """｢WACCA Lily R ゲート｣
+達成報酬"""
+EnglishMessageUSA = """[WACCA Lily R Gate]
+reward."""
+KoreanMessage = """｢WACCA Lily R 게이트｣
+달성 보수"""
+
+[USER_PLATE_BG_NAME_024]
+JapaneseMessage = "Lanota"
+EnglishMessageUSA = false
+KoreanMessage = false
+
+[USER_PLATE_BG_MES_024]
+JapaneseMessage = """「Lanota × WACCA」
+イベントゲート達成報酬"""
+EnglishMessageUSA = """[Lanota × WACCA]
+Event Gate reward."""
+KoreanMessage = """「Lanota × WACCA」
+이벤트 게이트 달성 보수"""
+
+[USER_PLATE_BG_NAME_025]
+JapaneseMessage = "イースター"
+EnglishMessageUSA = false
+KoreanMessage = false
+
+[USER_PLATE_BG_MES_025]
+JapaneseMessage = "VIP継続特典"
+EnglishMessageUSA = "VIP renewal bonus."
+KoreanMessage = "VIP 연속 특전"
+
+[USER_PLATE_BG_NAME_026]
+JapaneseMessage = "特盛りりぃ"
+EnglishMessageUSA = false
+KoreanMessage = false
+
+[USER_PLATE_BG_MES_026]
+JapaneseMessage = "VIP継続特典"
+EnglishMessageUSA = "VIP renewal bonus."
+KoreanMessage = "VIP 연속 특전"
+
+[USER_PLATE_BG_NAME_027]
+JapaneseMessage = "レミリア・スカーレット"
+EnglishMessageUSA = false
+KoreanMessage = false
+
+[USER_PLATE_BG_MES_027]
+JapaneseMessage = """「東方紅魔郷 × WACCA」
+イベントゲート達成報酬"""
+EnglishMessageUSA = false
+KoreanMessage = """「동방홍마향 × WACCA」
+이벤트 게이트 달성 보수"""
+
+[USER_PLATE_BG_NAME_028]
+JapaneseMessage = "フランドール・スカーレット"
+EnglishMessageUSA = false
+KoreanMessage = false
+
+[USER_PLATE_BG_MES_028]
+JapaneseMessage = """「東方紅魔郷 × WACCA」
+イベントゲート達成報酬"""
+EnglishMessageUSA = false
+KoreanMessage = """「동방홍마향 × WACCA」
+이벤트 게이트 달성 보수"""
+
+[USER_PLATE_BG_NAME_029]
+JapaneseMessage = "霊夢"
+EnglishMessageUSA = false
+KoreanMessage = false
+
+[USER_PLATE_BG_MES_029]
+JapaneseMessage = """「東方紅魔郷 × WACCA」
+イベントゲート達成報酬"""
+EnglishMessageUSA = false
+KoreanMessage = """「동방홍마향 × WACCA」
+이벤트 게이트 달성 보수"""
+
+[USER_PLATE_BG_NAME_030]
+JapaneseMessage = "魔理沙"
+EnglishMessageUSA = false
+KoreanMessage = false
+
+[USER_PLATE_BG_MES_030]
+JapaneseMessage = """「東方紅魔郷 × WACCA」
+イベントゲート達成報酬"""
+EnglishMessageUSA = false
+KoreanMessage = """「동방홍마향 × WACCA」
+이벤트 게이트 달성 보수"""
+
+[USER_PLATE_BG_NAME_031]
+JapaneseMessage = "Happy Around!"
+EnglishMessageUSA = false
+KoreanMessage = false
+
+[USER_PLATE_BG_MES_031]
+JapaneseMessage = """「D4DJ Groovy Mix × WACCA」
+イベントゲート達成報酬"""
+EnglishMessageUSA = false
+KoreanMessage = """「D4DJ Groovy Mix × WACCA」
+이벤트 게이트 달성 보수"""
+
+[USER_PLATE_BG_NAME_032]
+JapaneseMessage = "Peaky P-key"
+EnglishMessageUSA = false
+KoreanMessage = false
+
+[USER_PLATE_BG_MES_032]
+JapaneseMessage = """「D4DJ Groovy Mix × WACCA」
+イベントゲート達成報酬"""
+EnglishMessageUSA = false
+KoreanMessage = """「D4DJ Groovy Mix × WACCA」
+이벤트 게이트 달성 보수"""
+
+[USER_PLATE_BG_NAME_033]
+JapaneseMessage = "Photon Maiden"
+EnglishMessageUSA = false
+KoreanMessage = false
+
+[USER_PLATE_BG_MES_033]
+JapaneseMessage = """「D4DJ Groovy Mix × WACCA」
+イベントゲート達成報酬"""
+EnglishMessageUSA = false
+KoreanMessage = """「D4DJ Groovy Mix × WACCA」
+이벤트 게이트 달성 보수"""
+
+[USER_PLATE_BG_NAME_034]
+JapaneseMessage = "ユニオン"
+EnglishMessageUSA = false
+KoreanMessage = false
+
+[USER_PLATE_BG_MES_034]
+JapaneseMessage = """「アズールレーン × WACCA」
+イベントゲート達成報酬"""
+EnglishMessageUSA = false
+KoreanMessage = """「벽람항로 × WACCA」
+이벤트 게이트 달성 보수"""
+
+[USER_PLATE_BG_NAME_035]
+JapaneseMessage = "ロイヤル"
+EnglishMessageUSA = false
+KoreanMessage = false
+
+[USER_PLATE_BG_MES_035]
+JapaneseMessage = """「アズールレーン × WACCA」
+イベントゲート達成報酬"""
+EnglishMessageUSA = false
+KoreanMessage = """「벽람항로 × WACCA」
+이벤트 게이트 달성 보수"""
+
+[USER_PLATE_BG_NAME_036]
+JapaneseMessage = "鉄血"
+EnglishMessageUSA = false
+KoreanMessage = false
+
+[USER_PLATE_BG_MES_036]
+JapaneseMessage = """「アズールレーン × WACCA」
+イベントゲート達成報酬"""
+EnglishMessageUSA = false
+KoreanMessage = """「벽람항로 × WACCA」
+이벤트 게이트 달성 보수"""
+
+[USER_PLATE_BG_NAME_037]
+JapaneseMessage = "重桜"
+EnglishMessageUSA = false
+KoreanMessage = false
+
+[USER_PLATE_BG_MES_037]
+JapaneseMessage = """「アズールレーン × WACCA」
+イベントゲート達成報酬"""
+EnglishMessageUSA = false
+KoreanMessage = """「벽람항로 × WACCA」
+이벤트 게이트 달성 보수"""
+
+[USER_PLATE_BG_NAME_038]
+JapaneseMessage = "エリザベス&リリィ(2nd ANNIVERSARY)"
+EnglishMessageUSA = "Elizabeth & Lily (2nd ANNIVERSARY)"
+KoreanMessage = false
+
+[USER_PLATE_BG_MES_038]
+JapaneseMessage = """WACCA2周年！
+いつもプレイしてくれてありがとう！
+期間中にプレイ"""
+EnglishMessageUSA = """WACCA's 2nd Anniversary!
+Thank you for playing!
+Play during the event."""
+KoreanMessage = """WACCA 2주년!
+항상 플레이 해줘서 고마워!
+기간 중에 플레이"""
+
+[USER_PLATE_BG_NAME_039]
+JapaneseMessage = "ダーク"
+EnglishMessageUSA = "Dark"
+KoreanMessage = false
+
+[USER_PLATE_BG_MES_039]
+JapaneseMessage = """｢WACCA Reverse ゲート｣
+達成報酬"""
+EnglishMessageUSA = """[WACCA Reverse Gate]
+reward."""
+KoreanMessage = """｢WACCA Reverse 게이트｣
+달성 보수"""
+
+[USER_PLATE_BG_NAME_040]
+JapaneseMessage = "ルーン"
+EnglishMessageUSA = "Luin"
+KoreanMessage = false
+
+[USER_PLATE_BG_MES_040]
+JapaneseMessage = """｢WACCA Reverse ゲート｣
+達成報酬"""
+EnglishMessageUSA = """[WACCA Reverse Gate]
+reward."""
+KoreanMessage = """｢WACCA Reverse 게이트｣
+달성 보수"""
+
+[USER_PLATE_BG_NAME_041]
+JapaneseMessage = "【裏】ルーン"
+EnglishMessageUSA = "[Demon] Luin"
+KoreanMessage = false
+
+[USER_PLATE_BG_MES_041]
+JapaneseMessage = """WACCA BINGO で
+ALL CLEAR 30回達成"""
+EnglishMessageUSA = """In WACCA BINGO,
+achieve ALL CLEAR 30 times."""
+KoreanMessage = """WACCA BINGO에서
+ALL CLEAR 30회 달성"""
+
+[USER_PLATE_BG_NAME_042]
+JapaneseMessage = "ファンシー"
+EnglishMessageUSA = "Fancy"
+KoreanMessage = false
+
+[USER_PLATE_BG_MES_042]
+JapaneseMessage = "VIP継続特典"
+EnglishMessageUSA = "VIP renewal bonus."
+KoreanMessage = "VIP 연속 특전"
+
+[USER_PLATE_BG_NAME_043]
+JapaneseMessage = "インカンテーション"
+EnglishMessageUSA = "Incantation"
+KoreanMessage = false
+
+[USER_PLATE_BG_MES_043]
+JapaneseMessage = "VIP継続特典"
+EnglishMessageUSA = "VIP renewal bonus."
+KoreanMessage = "VIP 연속 특전"
+
+[USER_PLATE_BG_NAME_044]
+JapaneseMessage = "えりざべす"
+EnglishMessageUSA = "Elizabeth"
+KoreanMessage = false
+
+[USER_PLATE_BG_MES_044]
+JapaneseMessage = "｢リバースボックス｣から獲得"
+EnglishMessageUSA = "Obtained from [Reverse Box]."
+KoreanMessage = "｢리버스 박스｣에서 획득"
+
+[USER_PLATE_BG_NAME_045]
+JapaneseMessage = "えりざべす&りりぃ"
+EnglishMessageUSA = false
+KoreanMessage = false
+
+[USER_PLATE_BG_MES_045]
+JapaneseMessage = "｢リバースボックス｣から獲得"
+EnglishMessageUSA = false
+KoreanMessage = "｢리버스 박스｣에서 획득"
+
+[USER_PLATE_BG_NAME_046]
+JapaneseMessage = "光&対立"
+EnglishMessageUSA = false
+KoreanMessage = false
+
+[USER_PLATE_BG_MES_046]
+JapaneseMessage = """「Arcaea × WACCA」
+イベントゲート達成報酬"""
+EnglishMessageUSA = """[Arcaea × WACCA]
+Event Gate reward."""
+KoreanMessage = """「Arcaea × WACCA」
+이벤트 게이트 달성 보수"""
+
+[USER_PLATE_BG_NAME_047]
+JapaneseMessage = "DORO*C"
+EnglishMessageUSA = false
+KoreanMessage = false
+
+[USER_PLATE_BG_MES_047]
+JapaneseMessage = """「TANO*C EX*Stream」
+イベントゲート達成報酬"""
+EnglishMessageUSA = false
+KoreanMessage = """「TANO*C EX*Stream」
+이벤트 게이트 달성 보수"""
+
+[USER_PLATE_BG_NAME_048]
+JapaneseMessage = "IRRENA"
+EnglishMessageUSA = false
+KoreanMessage = false
+
+[USER_PLATE_BG_MES_048]
+JapaneseMessage = """「TANO*C EX*Stream」
+イベントゲート達成報酬"""
+EnglishMessageUSA = false
+KoreanMessage = """「TANO*C EX*Stream」
+이벤트 게이트 달성 보수"""
+
+[USER_PLATE_BG_NAME_049]
+JapaneseMessage = "オラ"
+EnglishMessageUSA = false
+KoreanMessage = false
+
+[USER_PLATE_BG_MES_049]
+JapaneseMessage = """「Muse Dash × WACCA」
+イベントゲート達成報酬"""
+EnglishMessageUSA = false
+KoreanMessage = """「Muse Dash × WACCA」
+이벤트 게이트 달성 보수"""
+
+[USER_PLATE_BG_NAME_050]
+JapaneseMessage = "特盛なあいつ"
+EnglishMessageUSA = false
+KoreanMessage = false
+
+[USER_PLATE_BG_MES_050]
+JapaneseMessage = "ラストスパートイベント報酬"
+EnglishMessageUSA = false
+KoreanMessage = "라스트스퍼트이벤트보수"
+
+[USER_PLATE_BG_NAME_051]
+JapaneseMessage = "特盛な大懶獣"
+EnglishMessageUSA = false
+KoreanMessage = false
+
+[USER_PLATE_BG_MES_051]
+JapaneseMessage = "ラストスパートイベント報酬"
+EnglishMessageUSA = false
+KoreanMessage = "라스트스퍼트이벤트보수"
+
+[USER_PLATE_BG_NAME_052]
+JapaneseMessage = "夜明け"
+EnglishMessageUSA = "Dawn"
+KoreanMessage = false
+
+[USER_PLATE_BG_MES_052]
+JapaneseMessage = "VIP継続特典"
+EnglishMessageUSA = "VIP renewal bonus."
+KoreanMessage = "VIP 연속 특전"
+
+[USER_PLATE_BG_NAME_053]
+JapaneseMessage = "ネイビー"
+EnglishMessageUSA = "Navy"
+KoreanMessage = false
+
+[USER_PLATE_BG_MES_053]
+JapaneseMessage = "VIP継続特典"
+EnglishMessageUSA = "VIP renewal bonus."
+KoreanMessage = "VIP 연속 특전"
+
+[USER_PLATE_BG_NAME_054]
+JapaneseMessage = "特盛るーん"
+EnglishMessageUSA = false
+KoreanMessage = false
+
+[USER_PLATE_BG_MES_054]
+JapaneseMessage = "VIP継続特典"
+EnglishMessageUSA = "VIP renewal bonus."
+KoreanMessage = "VIP 연속 특전"
+
+[USER_PLATE_BG_NAME_055]
+JapaneseMessage = "エリザベス＆リリィ(LAST SPURT)"
+EnglishMessageUSA = false
+KoreanMessage = false
+
+[USER_PLATE_BG_MES_055]
+JapaneseMessage = "VIP継続特典"
+EnglishMessageUSA = "VIP renewal bonus."
+KoreanMessage = "VIP 연속 특전"
+
+[USER_PLATE_BG_NAME_056]
+JapaneseMessage = "DIVE with Ü"
+EnglishMessageUSA = false
+KoreanMessage = false
+
+[USER_PLATE_BG_MES_056]
+JapaneseMessage = "DIVE with Üを1回プレイ"
+EnglishMessageUSA = "Play DIVE with Ü 1 time."
+KoreanMessage = """DIVE with Ü를
+１회 플레이"""

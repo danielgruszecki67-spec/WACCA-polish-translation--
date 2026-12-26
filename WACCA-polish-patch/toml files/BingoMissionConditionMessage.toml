@@ -1,0 +1,250 @@
+[MISSION_CONDITION_MES_MUSIC_PLAY_GENRE]
+JapaneseMessage = "「<V1>」ジャンルの楽曲を<V2>回プレイ"
+EnglishMessageUSA = "Play any song in the [<V1>] genre <V2> time(s)"
+KoreanMessage = "「<V1>」 장르의 악곡을 <V2>회 플레이"
+
+[MISSION_CONDITION_MES_MUSIC_PLAY_INITIAL]
+JapaneseMessage = "「<V1>」行の楽曲をプレイ"
+EnglishMessageUSA = "Play any song starting with the [<V1>] initial"
+KoreanMessage = "「<V1>」 행의 악곡을 플레이"
+
+[MISSION_CONDITION_MES_MUSIC_PLAY_DIFFICULTY_MAX]
+JapaneseMessage = "難易度<V1>の楽曲を<V2>回プレイ"
+EnglishMessageUSA = "Play any song on <V1> difficulty <V2> time(s)"
+KoreanMessage = "난이도 <V1>의 악곡을 <V2>회 플레이"
+
+[MISSION_CONDITION_MES_MUSIC_PLAY_DIFFICULTY]
+JapaneseMessage = "難易度<V1>以上の楽曲を<V2>回プレイ"
+EnglishMessageUSA = "Play any song on <V1> difficulty or higher <V2> time(s)"
+KoreanMessage = "난이도 <V1> 이상의 악곡을 <V2>회 플레이"
+
+[MISSION_CONDITION_MES_MUSIC_CLEAR_DIFFICULTY_MAX]
+JapaneseMessage = "難易度<V1>の楽曲を<V2>回クリア"
+EnglishMessageUSA = "Clear any song on <V1> difficulty"
+KoreanMessage = "난이도 <V1>의 악곡을 <V2>회 클리어"
+
+[MISSION_CONDITION_MES_MUSIC_CLEAR_DIFFICULTY]
+JapaneseMessage = "難易度<V1>以上の楽曲を<V2>回クリア"
+EnglishMessageUSA = "Clear any song on <V1> difficulty or higher <V2> time(s)"
+KoreanMessage = "난이도 <V1> 이상의 악곡을 <V2>회 클리어"
+
+[MISSION_CONDITION_MES_MUSIC_PLAY_GENRE_DIFFICULTY_MAX]
+JapaneseMessage = """「<V1>」ジャンルの楽曲を
+難易度<V2>で<V3>回プレイ"""
+EnglishMessageUSA = """Play a [<V1>] song
+on <V2> difficulty <V3> time(s)"""
+KoreanMessage = """「<V1>」 장르의 악곡을
+난이도 <V2>로 <V3>회 플레이"""
+
+[MISSION_CONDITION_MES_MUSIC_PLAY_GENRE_DIFFICULTY]
+JapaneseMessage = """「<V1>」ジャンルの楽曲を
+難易度<V2>以上で<V3>回プレイ"""
+EnglishMessageUSA = """Play any song in the [<V1>] genre
+on <V2> difficulty or higher <V3> time(s)"""
+KoreanMessage = """「<V1>」 장르의 악곡을
+난이도 <V2>이상으로 <V3>회 플레이"""
+
+[MISSION_CONDITION_MES_MUSIC_CLEAR_GENRE_DIFFICULTY_MAX]
+JapaneseMessage = """「<V1>」ジャンルの楽曲を
+難易度<V2>で<V3>回クリア"""
+EnglishMessageUSA = """Clear any song in the [<V1>] genre
+on <V2> difficulty <V3> time(s)"""
+KoreanMessage = """「<V1>」 장르의 악곡을
+난이도 <V2>로 <V3>회 클리어"""
+
+[MISSION_CONDITION_MES_MUSIC_CLEAR_GENRE_DIFFICULTY]
+JapaneseMessage = """「<V1>」ジャンルの楽曲を
+難易度<V2>以上で<V3>回クリア"""
+EnglishMessageUSA = """Clear any song in the [<V1>] genre
+on <V2> difficulty or higher <V3> time(s)"""
+KoreanMessage = """「<V1>」 장르의 악곡을
+난이도 <V2>이상으로 <V3>회 클리어"""
+
+[MISSION_CONDITION_MES_MUSIC_CLEAR_GENRE_DIFFICULTY_RATE_MAX]
+JapaneseMessage = """「<V1>」ジャンルの楽曲を
+難易度<V2>、レート<V3>以上で
+<V4>回クリア"""
+EnglishMessageUSA = """Clear any song in the [<V1>] genre
+on <V2> difficulty, and obtain
+a(n) <V3> or higher <V4> time(s)"""
+KoreanMessage = """「<V1>」 장르의 악곡을
+난이도 <V2>, 레이트 <V3>이상으로
+<V4>회 클리어"""
+
+[MISSION_CONDITION_MES_MUSIC_CLEAR_GENRE_DIFFICULTY_RATE]
+JapaneseMessage = """「<V1>」ジャンルの楽曲を
+難易度<V2>以上、レート<V3>以上で
+<V4>回クリア"""
+EnglishMessageUSA = """Clear any song in the [<V1>] genre
+on <V2> difficulty or higher, and obtain
+a(n) <V3> or higher <V4> time(s)"""
+KoreanMessage = """「<V1>」 장르의 악곡을
+난이도 <V2>이상, 레이트 <V3>이상으로
+<V4>회 클리어"""
+
+[MISSION_CONDITION_MES_MUSIC_FULLCOMBO_GENRE_DIFFICULTY_MAX]
+JapaneseMessage = """「<V1>」ジャンルの楽曲を
+難易度<V2>でフルコンボクリア"""
+EnglishMessageUSA = """Obtain Full Combo on any song in the
+[<V1>] genre on <V2> difficulty"""
+KoreanMessage = """「<V1>」 장르의 악곡을
+난이도 <V2>로 풀 콤보 클리어"""
+
+[MISSION_CONDITION_MES_MUSIC_FULLCOMBO_GENRE_DIFFICULTY]
+JapaneseMessage = """「<V1>」ジャンルの楽曲を
+難易度<V2>以上でフルコンボクリア"""
+EnglishMessageUSA = """Obtain Full Combo on any song in the genre [<V1>]
+on <V2> difficulty or higher"""
+KoreanMessage = """「<V1>」 장르의 악곡을
+난이도 <V2>이상으로 풀 콤보 클리어"""
+
+[MISSION_CONDITION_MES_MUSIC_PLAY_ARTIST]
+JapaneseMessage = "アーティスト「<V1>」の楽曲を<V2>回プレイ"
+EnglishMessageUSA = """Play any song by the artist [<V1>] <V2> time(s)"""
+KoreanMessage = "아티스트 「<V1>」의 악곡을 <V2>회 플레이"
+
+[MISSION_CONDITION_MES_MUSIC_CLEAR_ARTIST]
+JapaneseMessage = "アーティスト「<V1>」の楽曲を<V2>回クリア"
+EnglishMessageUSA = """Clear any song by the artist [<V1>] <V2> time(s)"""
+KoreanMessage = "아티스트 「<V1>」의 악곡을 <V2>회 클리어"
+
+[MISSION_CONDITION_MES_MUSIC_CLEAR_ARTIST_DIFIICULTY_MAX]
+JapaneseMessage = """アーティスト「<V1>」の楽曲を
+難易度<V2>で<V3>回クリア"""
+EnglishMessageUSA = """Clear any song by the artist [<V1>]
+on <V2> difficulty <V3> time(s)"""
+KoreanMessage = """아티스트 「<V1>」의 악곡을
+난이도 <V2>으로 <V3>회 클리어"""
+
+[MISSION_CONDITION_MES_MUSIC_CLEAR_ARTIST_DIFIICULTY]
+JapaneseMessage = """アーティスト「<V1>」の楽曲を
+難易度<V2>以上で<V3>回クリア"""
+EnglishMessageUSA = """Clear any song by the artist [<V1>]
+on <V2> difficulty or higher <V3> time(s)"""
+KoreanMessage = """아티스트 「<V1>」의 악곡을
+난이도 <V2>이상으로 <V3>회 클리어"""
+
+[MISSION_CONDITION_MES_MUSIC_CLEAR_RATE]
+JapaneseMessage = "楽曲をレート<V1>以上で<V2>回クリア"
+EnglishMessageUSA = "Clear with a(n) <V1> or higher <V2> time(s)"
+KoreanMessage = "악곡을 레이트 <V1>이상으로 <V2>회 클리어"
+
+[MISSION_CONDITION_MES_MUSIC_CLEAR_COMBO]
+JapaneseMessage = "楽曲を<V1>コンボ以上で<V2>回クリア"
+EnglishMessageUSA = "Clear any song with a <V1> combo or higher <V2> time(s)"
+KoreanMessage = "악곡을 <V1>콤보 이상으로 <V2>회 클리어"
+
+[MISSION_CONDITION_MES_MUSIC_CLEAR_MISS_NUM]
+JapaneseMessage = "楽曲をMiss<V1>以下でクリア"
+EnglishMessageUSA = "Clear any song with <V1> or fewer Misses"
+KoreanMessage = "악곡을 Miss <V1>이하로 클리어"
+
+[MISSION_CONDITION_MES_MUSIC_CLEAR_MISSLESS]
+JapaneseMessage = "楽曲をMissless以上で<V1>回クリア"
+EnglishMessageUSA = "Clear any song with a Missless or higher <V1> time(s)"
+KoreanMessage = "악곡을 Missless 이상으로 <V1>회 클리어"
+
+[MISSION_CONDITION_MES_MUSIC_CLEAR_FULLCOMBO]
+JapaneseMessage = "楽曲をフルコンボで<V1>回クリア"
+EnglishMessageUSA = "Clear any song with a Full Combo <V1> time(s)"
+KoreanMessage = "악곡을 풀 콤보로 <V1>회 클리어"
+
+[MISSION_CONDITION_MES_MUSIC_CLEAR_ALL_MARVELOUS]
+JapaneseMessage = "楽曲をAll Marvelousで<V1>回クリア"
+EnglishMessageUSA = "Clear any song with an All Marvelous <V1> time(s)"
+KoreanMessage = "악곡을 All Marvelous로 <V1>회 클리어"
+
+[MISSION_CONDITION_MES_MUSIC_PLAY_LEVEL]
+JapaneseMessage = "難易度Lv.<V1>以上の楽曲をプレイ"
+EnglishMessageUSA = "Play any song with Lv.<V1> difficulty or higher"
+KoreanMessage = "난이도 Lv.<V1>이상의 악곡을 플레이"
+
+[MISSION_CONDITION_MES_MUSIC_CLEAR_LEVEL]
+JapaneseMessage = "難易度Lv.<V1>以上の楽曲をクリア"
+EnglishMessageUSA = "Clear any song with Lv.<V1> difficulty or higher"
+KoreanMessage = "난이도 Lv.<V1>이상의 악곡을 클리어"
+
+[MISSION_CONDITION_MES_CHANGE_ICON]
+JapaneseMessage = "アイコンを変更してプレイする"
+EnglishMessageUSA = "Change your icon and play"
+KoreanMessage = "아이콘을 변경해 플레이한다."
+
+[MISSION_CONDITION_MES_CHANGE_TITLE]
+JapaneseMessage = "称号を変更してプレイする"
+EnglishMessageUSA = "Change your title and play"
+KoreanMessage = "칭호를 변경해 플레이한다."
+
+[MISSION_CONDITION_MES_CHANGE_PLATE]
+JapaneseMessage = "プレートを変更してプレイする"
+EnglishMessageUSA = "Change your plate and play"
+KoreanMessage = "플레이트를 변경해 플레이한다."
+
+[MISSION_CONDITION_MES_CHANGE_NAVIGATOR]
+JapaneseMessage = "ナビゲーターを変更してプレイする"
+EnglishMessageUSA = "Change your navigator and play"
+KoreanMessage = "내비게이터를 변경해 플레이한다."
+
+[MISSION_CONDITION_MES_GET_ICON]
+JapaneseMessage = "アイコンを<V1>個獲得する"
+EnglishMessageUSA = "Obtain <V1> icon(s)"
+KoreanMessage = "아이콘을 <V1>개 획득한다"
+
+[MISSION_CONDITION_MES_GET_TITLE]
+JapaneseMessage = "称号を<V1>個獲得する"
+EnglishMessageUSA = "Obtain <V1> title(s)"
+KoreanMessage = "칭호를 <V1>개 획득한다."
+
+[MISSION_CONDITION_MES_ACCUMULATE_WACCA_POINT]
+JapaneseMessage = "累計<V1>RP獲得する"
+EnglishMessageUSA = "Obtain a cumulative total of <V1> RP"
+KoreanMessage = "누적 <V1>RP를 획득한다"
+
+[MISSION_CONDITION_MES_ACCUMULATE_SCORE]
+JapaneseMessage = "楽曲プレイの累計スコア<V1>達成"
+EnglishMessageUSA = "Achieve a cumulative score of <V1> in song play"
+KoreanMessage = "악곡 플레이 누적 스코어 <V1> 달성"
+
+[MISSION_CONDITION_MES_ACCUMULATE_COMBO]
+JapaneseMessage = "累計<V1>コンボ達成"
+EnglishMessageUSA = "Reach a combo of <V1>"
+KoreanMessage = "누적 <V1>콤보 달성"
+
+[MISSION_CONDITION_MES_ACCUMULATE_GOOD]
+JapaneseMessage = "GOOD以上を累計<V1>達成"
+EnglishMessageUSA = "Reach a cumulative total of <V1> GOOD or higher notes"
+KoreanMessage = "GOOD 이상 판정 누적 <V1> 달성"
+
+[MISSION_CONDITION_MES_ACCUMULATE_GREAT]
+JapaneseMessage = "GREAT以上を累計<V1>達成"
+EnglishMessageUSA = "Reach a cumulative total of <V1> GREAT or higher notes"
+KoreanMessage = "GREAT 이상 판정 누적 <V1> 달성"
+
+[MISSION_CONDITION_MES_ACCUMULATE_MARVELOUS]
+JapaneseMessage = "MARVELOUSを累計<V1>達成"
+EnglishMessageUSA = "Reach a cumulative total of <V1> MARVELOUS notes"
+KoreanMessage = "MARVELOUS 판정 누적 <V1> 달성"
+
+[MISSION_CONDITION_MES_REGISTER_FAVORITE_MUSICE]
+JapaneseMessage = "楽曲をお気に入りに登録する"
+EnglishMessageUSA = "Add any song to your Favorites"
+KoreanMessage = "악곡을 즐겨찾기에 등록한다"
+
+[MISSION_CONDITION_MES_PLAY_STAGE_UP]
+JapaneseMessage = "ステージアップに挑戦する"
+EnglishMessageUSA = "Play a Stage Up challenge"
+KoreanMessage = "스테이지 업에 도전한다"
+
+[MISSION_CONDITION_MES_PLAY_WACCA]
+JapaneseMessage = "WACCAを<V1>回プレイ"
+EnglishMessageUSA = "Play WACCA <V1> time(s)"
+KoreanMessage = "WACCA를 <V1>회 플레이"
+
+[MISSION_CONDITION_MES_MUSIC_CLEAR_MIRROR]
+JapaneseMessage = "ミラー設定を「左右ミラー」で<V1>回クリア"
+EnglishMessageUSA = "Clear with the [Left/Right Mirror] mirror setting <V1> time(s)"
+KoreanMessage = "미러 설정을 「좌우 미러」로 <V1>회 클리어"
+
+[MISSION_CONDITION_MES_MUSIC_CLEAR_BPM]
+JapaneseMessage = "BPM<V1>以上の楽曲を<V2>回クリア"
+EnglishMessageUSA = "Clear a <V1> or higher BPM song <V2> time(s)"
+KoreanMessage = "BPM<V1> 이상의 악곡을 <V2>회 클리어"

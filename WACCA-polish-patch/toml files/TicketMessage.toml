@@ -1,0 +1,45 @@
+[TICKET_ITEM_NAME_001]
+JapaneseMessage = "期限付きEXオープンチケット"
+EnglishMessageUSA = "Expert Unlock Ticket (With Expiry)"
+KoreanMessage = "기간 한정 익스퍼트 해방 티켓"
+
+[TICKET_ITEM_MES_001]
+JapaneseMessage = false
+EnglishMessageUSA = false
+KoreanMessage = false
+
+[TICKET_ITEM_NAME_002]
+JapaneseMessage = "期限なしEXオープンチケット"
+EnglishMessageUSA = "Expert Unlock Ticket (No Expiry)"
+KoreanMessage = "무기한 익스퍼트 해방 티켓"
+
+[TICKET_ITEM_MES_002]
+JapaneseMessage = false
+EnglishMessageUSA = false
+KoreanMessage = false
+
+[TICKET_ITEM_NAME_003]
+JapaneseMessage = "EXPERTプレイチケット"
+EnglishMessageUSA = "Expert Play Ticket"
+KoreanMessage = "EXPERT 플레이 티켓"
+
+[TICKET_ITEM_MES_003]
+JapaneseMessage = """今回のプレイ中に限り、未開放のEXPERTがすべて遊べるようになります。
+<span size=\"13\">※ステージアップでは効果がありません。</>"""
+EnglishMessageUSA = """During this play, play any locked EXPERT songs.
+<span size=\"13\">※ No effect in Stage Up.</>"""
+KoreanMessage = """난이도 EXPERT를 일시적으로 플레이할 수 있게 하는 티켓입니다.
+※ 스테이지 업으로는 효과가 없다."""
+
+[TICKET_ITEM_NAME_004]
+JapaneseMessage = "+1曲ボーナスチケット"
+EnglishMessageUSA = "+1 Stage Bonus Ticket"
+KoreanMessage = "+1곡 보너스 티켓"
+
+[TICKET_ITEM_MES_004]
+JapaneseMessage = """今回のプレイに限り遊べる曲が1曲増えます。
+<span size=\"13\">※シングルプレイ以外では効果がありません。</>"""
+EnglishMessageUSA = """During this play, play 1 extra song.
+<span size=\"13\">※ No effect outside of singleplayer mode.</>"""
+KoreanMessage = """플레이 가능한 곡이 1곡 늘어나는 티켓입니다.
+※ 싱글 플레이 만 효과 있음."""

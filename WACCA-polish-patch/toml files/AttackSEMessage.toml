@@ -1,0 +1,225 @@
+[ATTACK_SE_SET_NAME_001]
+JapaneseMessage = "デフォルト(WACCA Lily R)"
+EnglishMessageUSA = "Default (WACCA Lily R)"
+KoreanMessage = false
+
+[ATTACK_SE_SET_MES_001]
+JapaneseMessage = "最初から所持"
+EnglishMessageUSA = "Obtained from the start."
+KoreanMessage = "처음부터 소지"
+
+[ATTACK_SE_SET_NAME_002]
+JapaneseMessage = "ウッド"
+EnglishMessageUSA = "Wood"
+KoreanMessage = false
+
+[ATTACK_SE_SET_MES_002]
+JapaneseMessage = "プレイヤーレベルを４にする"
+EnglishMessageUSA = "Achieve Player Level 4."
+KoreanMessage = "플레이어 레벨이 4가 된다"
+
+[ATTACK_SE_SET_NAME_005]
+JapaneseMessage = "スターライト"
+EnglishMessageUSA = "Starlight"
+KoreanMessage = false
+
+[ATTACK_SE_SET_MES_005]
+JapaneseMessage = "楽曲を４０回プレイ"
+EnglishMessageUSA = "Play 40 songs."
+KoreanMessage = "악곡을 40회 플레이"
+
+[ATTACK_SE_SET_NAME_006]
+JapaneseMessage = "Ｊ－ドラム"
+EnglishMessageUSA = "J-Drums"
+KoreanMessage = false
+
+[ATTACK_SE_SET_MES_006]
+JapaneseMessage = "楽曲を８０回クリア"
+EnglishMessageUSA = "Clear 80 songs."
+KoreanMessage = "악곡을 80회 플레이"
+
+[ATTACK_SE_SET_NAME_007]
+JapaneseMessage = "ドライヴ"
+EnglishMessageUSA = "Drive"
+KoreanMessage = false
+
+[ATTACK_SE_SET_MES_007]
+JapaneseMessage = """難易度ＥＸＰＥＲＴで
+ALL Marvelousを３回達成"""
+EnglishMessageUSA = """Achieve 3 ALL Marvelous
+on EXPERT difficulty."""
+KoreanMessage = """난이도 EXPERT에서
+ALL Marvelous를 3회 달성"""
+
+[ATTACK_SE_SET_NAME_008]
+JapaneseMessage = "クラップ"
+EnglishMessageUSA = "Clap"
+KoreanMessage = false
+
+[ATTACK_SE_SET_MES_008]
+JapaneseMessage = "楽曲を２０回プレイ"
+EnglishMessageUSA = "Play 20 songs."
+KoreanMessage = "악곡을 20회 플레이"
+
+[ATTACK_SE_SET_NAME_010]
+JapaneseMessage = "わんにゃんパーク"
+EnglishMessageUSA = "Pet Park"
+KoreanMessage = false
+
+[ATTACK_SE_SET_MES_010]
+JapaneseMessage = """難易度ＥＸＰＥＲＴで
+Full Comboを２０回達成"""
+EnglishMessageUSA = """Achieve 20 Full Combos
+on EXPERT difficulty."""
+KoreanMessage = """난이도 EXPERT에서
+Full Combo를 20회 달성"""
+
+[ATTACK_SE_SET_NAME_011]
+JapaneseMessage = "タノシーガチ"
+EnglishMessageUSA = "TANO*C Clash"
+KoreanMessage = false
+
+[ATTACK_SE_SET_MES_011]
+JapaneseMessage = """アルティメット・タノシー!!!!!!!!!!
+タノシーコロシアム
+イベント報酬"""
+EnglishMessageUSA = """[Ultimate TANO*C!!!!!!!!!!]
+TANO*C Colosseum
+event reward."""
+KoreanMessage = """얼티밋・타노시!!!!!!!!!!
+타노시 콜로세움
+이벤트 보수"""
+
+[ATTACK_SE_SET_NAME_012]
+JapaneseMessage = "ハードコアキック"
+EnglishMessageUSA = "Hardcore Kick"
+KoreanMessage = false
+
+[ATTACK_SE_SET_MES_012]
+JapaneseMessage = "｢リバースボックス｣から獲得"
+EnglishMessageUSA = "Obtained from [Reverse Box]."
+KoreanMessage = "｢리버스 박스｣에서 획득"
+
+[ATTACK_SE_SET_NAME_013]
+JapaneseMessage = "シンプル"
+EnglishMessageUSA = "Simple"
+KoreanMessage = false
+
+[ATTACK_SE_SET_MES_013]
+JapaneseMessage = """｢WACCA Lily ゲート｣
+達成報酬"""
+EnglishMessageUSA = """[WACCA Lily Gate]
+reward."""
+KoreanMessage = """WACCA Lily
+｢베이직 게이트｣
+달성 보수"""
+
+[ATTACK_SE_SET_NAME_014]
+JapaneseMessage = "テニス"
+EnglishMessageUSA = "Tennis"
+KoreanMessage = false
+
+[ATTACK_SE_SET_MES_014]
+JapaneseMessage = "VIP継続特典"
+EnglishMessageUSA = "VIP renewal bonus."
+KoreanMessage = "VIP 연속 특전"
+
+[ATTACK_SE_SET_NAME_015]
+JapaneseMessage = "タンバリン"
+EnglishMessageUSA = "Tambourine"
+KoreanMessage = false
+
+[ATTACK_SE_SET_MES_015]
+JapaneseMessage = "｢リリィボックス｣から獲得"
+EnglishMessageUSA = "Obtained from [Lily Box]."
+KoreanMessage = "｢릴리 박스｣에서 획득"
+
+[ATTACK_SE_SET_NAME_016]
+JapaneseMessage = "GROOVE"
+EnglishMessageUSA = false
+KoreanMessage = false
+
+[ATTACK_SE_SET_MES_016]
+JapaneseMessage = """「グルーヴコースター × WACCA」第2弾
+イベントゲート達成報酬"""
+EnglishMessageUSA = """[Groove Coaster × WACCA] Round 2
+Event Gate reward."""
+KoreanMessage = """「그루브 코스터 × WACCA」 제 2 탄
+이벤트 게이트
+달성 보수"""
+
+[ATTACK_SE_SET_NAME_017]
+JapaneseMessage = "デフォルト(WACCA)"
+EnglishMessageUSA = "Default (WACCA)"
+KoreanMessage = false
+
+[ATTACK_SE_SET_MES_017]
+JapaneseMessage = "最初から所持"
+EnglishMessageUSA = "Obtained from the start."
+KoreanMessage = "처음부터 소지"
+
+[ATTACK_SE_SET_NAME_018]
+JapaneseMessage = "包丁トントン"
+EnglishMessageUSA = "Kitchen Knife"
+KoreanMessage = false
+
+[ATTACK_SE_SET_MES_018]
+JapaneseMessage = "｢アールボックス｣から獲得"
+EnglishMessageUSA = "Obtained from [R Box]."
+KoreanMessage = "｢알 박스｣에서 획득"
+
+[ATTACK_SE_SET_NAME_019]
+JapaneseMessage = "ドア"
+EnglishMessageUSA = "Door"
+KoreanMessage = false
+
+[ATTACK_SE_SET_MES_019]
+JapaneseMessage = """｢WACCA Lily R ゲート｣
+達成報酬"""
+EnglishMessageUSA = """[WACCA Lily R Gate]
+reward."""
+KoreanMessage = """｢WACCA Lily R 게이트｣
+달성 보수"""
+
+[ATTACK_SE_SET_NAME_020]
+JapaneseMessage = "シャワー"
+EnglishMessageUSA = "Shower"
+KoreanMessage = false
+
+[ATTACK_SE_SET_MES_020]
+JapaneseMessage = "VIP継続特典"
+EnglishMessageUSA = "VIP renewal bonus."
+KoreanMessage = "VIP 연속 특전"
+
+[ATTACK_SE_SET_NAME_021]
+JapaneseMessage = "鹿威し"
+EnglishMessageUSA = "Shishi-odoshi"
+KoreanMessage = false
+
+[ATTACK_SE_SET_MES_021]
+JapaneseMessage = "｢リバースボックス｣から獲得"
+EnglishMessageUSA = "Obtained from [Reverse Box]."
+KoreanMessage = "｢리버스 박스｣에서 획득"
+
+[ATTACK_SE_SET_NAME_022]
+JapaneseMessage = "メトロノーム"
+EnglishMessageUSA = "Metronome"
+KoreanMessage = false
+
+[ATTACK_SE_SET_MES_022]
+JapaneseMessage = """｢WACCA Reverse ゲート｣
+達成報酬"""
+EnglishMessageUSA = """[WACCA Reverse Gate]
+reward."""
+KoreanMessage = """｢WACCA Reverse 게이트｣
+달성 보수"""
+
+[ATTACK_SE_SET_NAME_023]
+JapaneseMessage = "タンバリンMk-Ⅱ"
+EnglishMessageUSA = "Tambourine Mk.II"
+KoreanMessage = false
+
+[ATTACK_SE_SET_MES_023]
+JapaneseMessage = "VIP継続特典"
+EnglishMessageUSA = "VIP renewal bonus."
+KoreanMessage = "VIP 연속 특전"

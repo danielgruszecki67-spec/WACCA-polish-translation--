@@ -1,0 +1,921 @@
+[ADVERTISE_MESSAGE]
+JapaneseMessage = "【TANO*C】【Hestia】<ADVERTISE>"
+EnglishMessageUSA = false
+KoreanMessage = false
+
+[CHEER_VOICE_02]
+JapaneseMessage = "【TANO*C】いいね！"
+EnglishMessageUSA = false
+KoreanMessage = false
+
+[CHEER_VOICE_03]
+JapaneseMessage = "【TANO*C】その調子だ！"
+EnglishMessageUSA = false
+KoreanMessage = false
+
+[CHEER_VOICE_04]
+JapaneseMessage = "【TANO*C】もうちょっと！"
+EnglishMessageUSA = false
+KoreanMessage = false
+
+[CHEER_VOICE_05]
+JapaneseMessage = "【TANO*C】ボクは君のこと信じてるぜ！"
+EnglishMessageUSA = false
+KoreanMessage = false
+
+[CHEER_VOICE_08]
+JapaneseMessage = "何？やってやろうじゃねぇか。"
+EnglishMessageUSA = false
+KoreanMessage = false
+
+[CHEER_VOICE_09]
+JapaneseMessage = "何？やってやろうじゃねぇか。"
+EnglishMessageUSA = false
+KoreanMessage = false
+
+[CHEER_VOICE_10]
+JapaneseMessage = "たのしみー！"
+EnglishMessageUSA = false
+KoreanMessage = false
+
+[CONFIRM_MSG_01]
+JapaneseMessage = "オイっ！選ぶのがおせぇぞ！時間が切れちまった！"
+EnglishMessageUSA = false
+KoreanMessage = false
+
+[CONFIRM_MSG_02]
+JapaneseMessage = "それじゃあ、いっちょやってみっか！"
+EnglishMessageUSA = false
+KoreanMessage = false
+
+[TIMEUP_MSG_00]
+JapaneseMessage = "オイっ！選ぶのがおせぇぞ！時間が切れちまった！"
+EnglishMessageUSA = false
+KoreanMessage = false
+
+[GATE_ITEM_GET_00]
+JapaneseMessage = "いよぉぉおおおお！"
+EnglishMessageUSA = false
+KoreanMessage = false
+
+[GATE_ITEM_GET_01]
+JapaneseMessage = "アイテムゲット！"
+EnglishMessageUSA = false
+KoreanMessage = false
+
+[GATE_ITEM_GET_02]
+JapaneseMessage = "…ど、ドロボー！！"
+EnglishMessageUSA = false
+KoreanMessage = false
+
+[GATE_ITEM_GET_03]
+JapaneseMessage = "いよぉぉおおおお！"
+EnglishMessageUSA = false
+KoreanMessage = false
+
+[GATE_ITEM_GET_04]
+JapaneseMessage = "アイテムゲット！"
+EnglishMessageUSA = false
+KoreanMessage = false
+
+[GATE_ITEM_GET_05]
+JapaneseMessage = "…ど、ドロボー！！"
+EnglishMessageUSA = false
+KoreanMessage = false
+
+[GATE_MISSION_APPEAR_VOICE_00]
+JapaneseMessage = "出、出～www　ミッション先進めない奴～www"
+EnglishMessageUSA = false
+KoreanMessage = false
+
+[GATE_MISSION_APPEAR_VOICE_01]
+JapaneseMessage = "何？やってやろうじゃねぇか。"
+EnglishMessageUSA = false
+KoreanMessage = false
+
+[GATE_MISSION_APPEAR_VOICE_02]
+JapaneseMessage = "出、出～www　ミッション先進めない奴～www"
+EnglishMessageUSA = false
+KoreanMessage = false
+
+[GATE_MISSION_CLEAR_VOICE_00]
+JapaneseMessage = "いよぉぉおおおお！"
+EnglishMessageUSA = false
+KoreanMessage = false
+
+[GATE_MISSION_CLEAR_VOICE_01]
+JapaneseMessage = "いよぉぉおおおお！"
+EnglishMessageUSA = false
+KoreanMessage = false
+
+[GATE_MISSION_CLEAR_VOICE_02]
+JapaneseMessage = "いよぉぉおおおお！"
+EnglishMessageUSA = false
+KoreanMessage = false
+
+[ITEM_GET_00]
+JapaneseMessage = "…ど、ドロボー！！"
+EnglishMessageUSA = false
+KoreanMessage = false
+
+[ITEM_GET_01]
+JapaneseMessage = "アイテムゲット！"
+EnglishMessageUSA = false
+KoreanMessage = false
+
+[LEVEL_UP]
+JapaneseMessage = "いよぉぉおおおお！"
+EnglishMessageUSA = false
+KoreanMessage = false
+
+[MODE_SELECT_IMPOSSIBLE_00]
+JapaneseMessage = "それはアカーーン！"
+EnglishMessageUSA = false
+KoreanMessage = false
+
+[MODE_SELECT_MENU_00]
+JapaneseMessage = "シングルプレ～イイェッヘ～イ♪"
+EnglishMessageUSA = false
+KoreanMessage = false
+
+[MODE_SELECT_MENU_01]
+JapaneseMessage = "マルチプレイ！"
+EnglishMessageUSA = false
+KoreanMessage = false
+
+[MODE_SELECT_MENU_03]
+JapaneseMessage = "ステージア～～～～～ップ"
+EnglishMessageUSA = false
+KoreanMessage = false
+
+[MODE_SELECT_MENU_04]
+JapaneseMessage = "ショーーーーップ！！"
+EnglishMessageUSA = false
+KoreanMessage = false
+
+[MODE_SELECT_MSG_00]
+JapaneseMessage = "それはアカーーン！"
+EnglishMessageUSA = false
+KoreanMessage = false
+
+[MODE_SELECT_TOP]
+JapaneseMessage = "こんにちはー。"
+EnglishMessageUSA = false
+KoreanMessage = false
+
+[MULTIPLAY_MSG_03]
+JapaneseMessage = "こんにちはー。"
+EnglishMessageUSA = false
+KoreanMessage = false
+
+[MULTIPLAY_MSG_18]
+JapaneseMessage = "こんにちはー。"
+EnglishMessageUSA = false
+KoreanMessage = false
+
+[MULTIPLAY_MUSIC_SELECT_MSG_10]
+JapaneseMessage = "それじゃあ、いっちょやってみっか！"
+EnglishMessageUSA = false
+KoreanMessage = false
+
+[MUSIC_SELECT_MUSIC_NUM_00]
+JapaneseMessage = "遊びたい曲を選んでくれ～～～～～！！"
+EnglishMessageUSA = false
+KoreanMessage = false
+
+[MUSIC_SELECT_MUSIC_NUM_01]
+JapaneseMessage = "遊びたい曲を選んでくれ～～～～～！！"
+EnglishMessageUSA = false
+KoreanMessage = false
+
+[MUSICSELECT_MSG_01]
+JapaneseMessage = "オイっ！選ぶのがおせぇぞ！時間が切れちまった！"
+EnglishMessageUSA = false
+KoreanMessage = false
+
+[MUSICSELECT_MSG_02]
+JapaneseMessage = "遊びたい曲を選んでくれ～～～～～！！"
+EnglishMessageUSA = false
+KoreanMessage = false
+
+[MUSICSELECT_MSG_03]
+JapaneseMessage = "遊びたい曲を選んでくれ～～～～～！！"
+EnglishMessageUSA = false
+KoreanMessage = false
+
+[MUSICSELECT_MSG_10]
+JapaneseMessage = "助けてくれー！"
+EnglishMessageUSA = false
+KoreanMessage = false
+
+[MUSICSELECT_MSG_11]
+JapaneseMessage = "助けてくれー！"
+EnglishMessageUSA = false
+KoreanMessage = false
+
+[NAME_ENTRY_NG_WORD_00]
+JapaneseMessage = "それはアカーーン！"
+EnglishMessageUSA = false
+KoreanMessage = false
+
+[NAME_ENTRY_NG_WORD_01]
+JapaneseMessage = "それはアカーーン！"
+EnglishMessageUSA = false
+KoreanMessage = false
+
+[NEW_RECORD]
+JapaneseMessage = "ついに、…始まる！"
+EnglishMessageUSA = false
+KoreanMessage = false
+
+[NOTIFY_00]
+JapaneseMessage = "たのしみー！"
+EnglishMessageUSA = false
+KoreanMessage = false
+
+[RESULT_MSG_00]
+JapaneseMessage = false
+EnglishMessageUSA = false
+KoreanMessage = false
+
+[RESULT_MSG_01]
+JapaneseMessage = false
+EnglishMessageUSA = false
+KoreanMessage = false
+
+[RESULT_MSG_02]
+JapaneseMessage = false
+EnglishMessageUSA = false
+KoreanMessage = false
+
+[RESULT_MSG_03]
+JapaneseMessage = false
+EnglishMessageUSA = false
+KoreanMessage = false
+
+[RESULT_MSG_04]
+JapaneseMessage = false
+EnglishMessageUSA = false
+KoreanMessage = false
+
+[RESULT_MSG_05]
+JapaneseMessage = false
+EnglishMessageUSA = false
+KoreanMessage = false
+
+[RESULT_MSG_06]
+JapaneseMessage = false
+EnglishMessageUSA = false
+KoreanMessage = false
+
+[RESULT_RATE_MSG_00]
+JapaneseMessage = "ドンマイドンマイ。"
+EnglishMessageUSA = false
+KoreanMessage = false
+
+[RESULT_RATE_MSG_01]
+JapaneseMessage = "まぁまぁまぁまぁまぁまぁまぁ、こっからよね。うん。"
+EnglishMessageUSA = false
+KoreanMessage = false
+
+[RESULT_RATE_MSG_02]
+JapaneseMessage = "まぁまぁまぁまぁまぁまぁまぁ、こっからよね。うん。"
+EnglishMessageUSA = false
+KoreanMessage = false
+
+[RESULT_RATE_MSG_03]
+JapaneseMessage = "まぁまぁまぁまぁまぁまぁまぁ、こっからよね。うん。"
+EnglishMessageUSA = false
+KoreanMessage = false
+
+[RESULT_RATE_MSG_04]
+JapaneseMessage = "まぁまぁまぁまぁまぁまぁまぁ、こっからよね。うん。"
+EnglishMessageUSA = false
+KoreanMessage = false
+
+[RESULT_RATE_MSG_05]
+JapaneseMessage = "まぁまぁまぁまぁまぁまぁまぁ、こっからよね。うん。"
+EnglishMessageUSA = false
+KoreanMessage = false
+
+[RESULT_RATE_MSG_06]
+JapaneseMessage = "あ、あ、あ、あ、あ、あ、あ、…あーースゴイーーー！！！"
+EnglishMessageUSA = false
+KoreanMessage = false
+
+[RESULT_RATE_MSG_06_2]
+JapaneseMessage = "あ、あ、あ、あ、あ、あ、あ、…あーースゴイーーー！！！"
+EnglishMessageUSA = false
+KoreanMessage = false
+
+[RESULT_RATE_MSG_07]
+JapaneseMessage = "あ、あ、あ、あ、あ、あ、あ、…あーースゴイーーー！！！"
+EnglishMessageUSA = false
+KoreanMessage = false
+
+[RESULT_RATE_MSG_07_2]
+JapaneseMessage = "あ、あ、あ、あ、あ、あ、あ、…あーースゴイーーー！！！"
+EnglishMessageUSA = false
+KoreanMessage = false
+
+[RESULT_RATE_MSG_08]
+JapaneseMessage = "はいはいはいはい。どーせこれ、ツイッターに上げるんでしょう。"
+EnglishMessageUSA = false
+KoreanMessage = false
+
+[RESULT_RATE_MSG_08_2]
+JapaneseMessage = "はいはいはいはい。どーせこれ、ツイッターに上げるんでしょう。"
+EnglishMessageUSA = false
+KoreanMessage = false
+
+[RESULT_RATE_MSG_09]
+JapaneseMessage = "はいはいはいはい。どーせこれ、ツイッターに上げるんでしょう。"
+EnglishMessageUSA = false
+KoreanMessage = false
+
+[SEE_YOU_MSG_09]
+JapaneseMessage = """ん゛ん゛ん゛ん゛ん゛
+ランキング入りしたおめでと～～～ん！！"""
+EnglishMessageUSA = false
+KoreanMessage = false
+
+[RESULT_RATE_BOSS_FAILED_MSG_00]
+JapaneseMessage = "助けてくれー！"
+EnglishMessageUSA = false
+KoreanMessage = false
+
+[RESULT_RATE_BOSS_FAILED_MSG_01]
+JapaneseMessage = "助けてくれー！"
+EnglishMessageUSA = false
+KoreanMessage = false
+
+[RESULT_RATE_BOSS_FAILED_MSG_02]
+JapaneseMessage = "助けてくれー！"
+EnglishMessageUSA = false
+KoreanMessage = false
+
+[RESULT_RATE_BOSS_FAILED_MSG_03]
+JapaneseMessage = "助けてくれー！"
+EnglishMessageUSA = false
+KoreanMessage = false
+
+[RESULT_RATE_BOSS_FAILED_MSG_04]
+JapaneseMessage = "助けてくれー！"
+EnglishMessageUSA = false
+KoreanMessage = false
+
+[RESULT_RATE_BOSS_FAILED_MSG_05]
+JapaneseMessage = "助けてくれー！"
+EnglishMessageUSA = false
+KoreanMessage = false
+
+[RESULT_RATE_BOSS_FAILED_MSG_06]
+JapaneseMessage = "助けてくれー！"
+EnglishMessageUSA = false
+KoreanMessage = false
+
+[RESULT_RATE_BOSS_FAILED_MSG_06_2]
+JapaneseMessage = "助けてくれー！"
+EnglishMessageUSA = false
+KoreanMessage = false
+
+[RESULT_RATE_BOSS_FAILED_MSG_07]
+JapaneseMessage = "助けてくれー！"
+EnglishMessageUSA = false
+KoreanMessage = false
+
+[RESULT_RATE_BOSS_FAILED_MSG_07_2]
+JapaneseMessage = "助けてくれー！"
+EnglishMessageUSA = false
+KoreanMessage = false
+
+[RESULT_RATE_BOSS_FAILED_MSG_08]
+JapaneseMessage = "助けてくれー！"
+EnglishMessageUSA = false
+KoreanMessage = false
+
+[RESULT_RATE_BOSS_FAILED_MSG_08_2]
+JapaneseMessage = "助けてくれー！"
+EnglishMessageUSA = false
+KoreanMessage = false
+
+[RESULT_RATE_BOSS_FAILED_MSG_09]
+JapaneseMessage = "助けてくれー！"
+EnglishMessageUSA = false
+KoreanMessage = false
+
+[RESULT_RATE_BOSS_CLEAR_MSG_00]
+JapaneseMessage = "あ、あ、あ、あ、あ、あ、あ、…あーースゴイーーー！！！"
+EnglishMessageUSA = false
+KoreanMessage = false
+
+[RESULT_RATE_BOSS_CLEAR_MSG_01]
+JapaneseMessage = "あ、あ、あ、あ、あ、あ、あ、…あーースゴイーーー！！！"
+EnglishMessageUSA = false
+KoreanMessage = false
+
+[RESULT_RATE_BOSS_CLEAR_MSG_02]
+JapaneseMessage = "あ、あ、あ、あ、あ、あ、あ、…あーースゴイーーー！！！"
+EnglishMessageUSA = false
+KoreanMessage = false
+
+[RESULT_RATE_BOSS_CLEAR_MSG_03]
+JapaneseMessage = "あ、あ、あ、あ、あ、あ、あ、…あーースゴイーーー！！！"
+EnglishMessageUSA = false
+KoreanMessage = false
+
+[RESULT_RATE_BOSS_CLEAR_MSG_04]
+JapaneseMessage = "あ、あ、あ、あ、あ、あ、あ、…あーースゴイーーー！！！"
+EnglishMessageUSA = false
+KoreanMessage = false
+
+[RESULT_RATE_BOSS_CLEAR_MSG_05]
+JapaneseMessage = "あ、あ、あ、あ、あ、あ、あ、…あーースゴイーーー！！！"
+EnglishMessageUSA = false
+KoreanMessage = false
+
+[RESULT_RATE_BOSS_CLEAR_MSG_06]
+JapaneseMessage = "あ、あ、あ、あ、あ、あ、あ、…あーースゴイーーー！！！"
+EnglishMessageUSA = false
+KoreanMessage = false
+
+[RESULT_RATE_BOSS_CLEAR_MSG_06_2]
+JapaneseMessage = "あ、あ、あ、あ、あ、あ、あ、…あーースゴイーーー！！！"
+EnglishMessageUSA = false
+KoreanMessage = false
+
+[RESULT_RATE_BOSS_CLEAR_MSG_07]
+JapaneseMessage = "あ、あ、あ、あ、あ、あ、あ、…あーースゴイーーー！！！"
+EnglishMessageUSA = false
+KoreanMessage = false
+
+[RESULT_RATE_BOSS_CLEAR_MSG_07_2]
+JapaneseMessage = "あ、あ、あ、あ、あ、あ、あ、…あーースゴイーーー！！！"
+EnglishMessageUSA = false
+KoreanMessage = false
+
+[RESULT_RATE_BOSS_CLEAR_MSG_08]
+JapaneseMessage = "あ、あ、あ、あ、あ、あ、あ、…あーースゴイーーー！！！"
+EnglishMessageUSA = false
+KoreanMessage = false
+
+[RESULT_RATE_BOSS_CLEAR_MSG_08_2]
+JapaneseMessage = "あ、あ、あ、あ、あ、あ、あ、…あーースゴイーーー！！！"
+EnglishMessageUSA = false
+KoreanMessage = false
+
+[RESULT_RATE_BOSS_CLEAR_MSG_09]
+JapaneseMessage = "あ、あ、あ、あ、あ、あ、あ、…あーースゴイーーー！！！"
+EnglishMessageUSA = false
+KoreanMessage = false
+
+[SEE_YOU_MSG_25]
+JapaneseMessage = """おつかれさまでしたーーー！！！！！
+またやってねーーー！！！！！"""
+EnglishMessageUSA = false
+KoreanMessage = false
+
+[SEE_YOU_MSG_26]
+JapaneseMessage = "おーしまいっ！ありがと！"
+EnglishMessageUSA = false
+KoreanMessage = false
+
+[SEE_YOU_MSG_28]
+JapaneseMessage = "おーしまいっ！ありがと！"
+EnglishMessageUSA = false
+KoreanMessage = false
+
+[SEE_YOU_STG_UP_MES_01]
+JapaneseMessage = """おつかれさまでしたーーー！！！！！
+またやってねーーー！！！！！"""
+EnglishMessageUSA = false
+KoreanMessage = false
+
+[SEE_YOU_STG_UP_MES_02]
+JapaneseMessage = "おーしまいっ！ありがと！"
+EnglishMessageUSA = false
+KoreanMessage = false
+
+[SEE_YOU_STG_UP_MES_03]
+JapaneseMessage = """おつかれさまでしたーーー！！！！！
+またやってねーーー！！！！！"""
+EnglishMessageUSA = false
+KoreanMessage = false
+
+[SELECT_CAUTION_00]
+JapaneseMessage = "それじゃあ、いっちょやってみっか！"
+EnglishMessageUSA = false
+KoreanMessage = false
+
+[SELECT_CAUTION_01]
+JapaneseMessage = "それはアカーーン！"
+EnglishMessageUSA = false
+KoreanMessage = false
+
+[SHOP_MSG_05]
+JapaneseMessage = "まいどありー！"
+EnglishMessageUSA = false
+KoreanMessage = false
+
+[SHOP_MSG_06]
+JapaneseMessage = "そ～れ～は～無理無理無理無理無理無理無理無理無理無理無理無理無理無理無理無理無理無理無理無理無理無理無理無理無理！"
+EnglishMessageUSA = false
+KoreanMessage = false
+
+[SHOP_MSG_07]
+JapaneseMessage = "そ～れ～は～無理無理無理無理無理無理無理無理無理無理無理無理無理無理無理無理無理無理無理無理無理無理無理無理無理！"
+EnglishMessageUSA = false
+KoreanMessage = false
+
+[STAGE_UP_MSG_00]
+JapaneseMessage = "いよぉぉおおおお！"
+EnglishMessageUSA = false
+KoreanMessage = false
+
+[STAGE_UP_PASS_MSG_00]
+JapaneseMessage = "いよぉぉおおおお！"
+EnglishMessageUSA = false
+KoreanMessage = false
+
+[STAGE_UP_PASS_MSG_01]
+JapaneseMessage = "いよぉぉおおおお！"
+EnglishMessageUSA = false
+KoreanMessage = false
+
+[STAGE_UP_PASS_MSG_02]
+JapaneseMessage = "いよぉぉおおおお！"
+EnglishMessageUSA = false
+KoreanMessage = false
+
+[STAGE_UP_PASS_MSG_03]
+JapaneseMessage = "いよぉぉおおおお！"
+EnglishMessageUSA = false
+KoreanMessage = false
+
+[STAGE_UP_PASS_MSG_04]
+JapaneseMessage = "いよぉぉおおおお！"
+EnglishMessageUSA = false
+KoreanMessage = false
+
+[STAGE_UP_PASS_MSG_05]
+JapaneseMessage = "いよぉぉおおおお！"
+EnglishMessageUSA = false
+KoreanMessage = false
+
+[STAGE_UP_PASS_MSG_06]
+JapaneseMessage = "いよぉぉおおおお！"
+EnglishMessageUSA = false
+KoreanMessage = false
+
+[STAGE_UP_PASS_MSG_07]
+JapaneseMessage = "いよぉぉおおおお！"
+EnglishMessageUSA = false
+KoreanMessage = false
+
+[STAGE_UP_PASS_MSG_08]
+JapaneseMessage = "いよぉぉおおおお！"
+EnglishMessageUSA = false
+KoreanMessage = false
+
+[STAGE_UP_PASS_MSG_09]
+JapaneseMessage = "いよぉぉおおおお！"
+EnglishMessageUSA = false
+KoreanMessage = false
+
+[STAGE_UP_PASS_MSG_10]
+JapaneseMessage = "いよぉぉおおおお！"
+EnglishMessageUSA = false
+KoreanMessage = false
+
+[STAGE_UP_PASS_MSG_11]
+JapaneseMessage = "いよぉぉおおおお！"
+EnglishMessageUSA = false
+KoreanMessage = false
+
+[STAGE_UP_PASS_MSG_12]
+JapaneseMessage = "いよぉぉおおおお！"
+EnglishMessageUSA = false
+KoreanMessage = false
+
+[STAGE_UP_PASS_MSG_13]
+JapaneseMessage = "いよぉぉおおおお！"
+EnglishMessageUSA = false
+KoreanMessage = false
+
+[STAGE_UP_SELECT]
+JapaneseMessage = "こんにちはー。"
+EnglishMessageUSA = false
+KoreanMessage = false
+
+[TOTAL_RESULT_IN_MSG]
+JapaneseMessage = "お疲れ様でした。けっかはっぴょー！"
+EnglishMessageUSA = false
+KoreanMessage = false
+
+[WELCOME_AIME_USER_DATA]
+JapaneseMessage = "いらっしゃーい！よく来たねぇ。"
+EnglishMessageUSA = false
+KoreanMessage = false
+
+[WELCOME_CONTINUOUS_LOGIN_BONUS]
+JapaneseMessage = "いよぉぉおおおお！"
+EnglishMessageUSA = false
+KoreanMessage = false
+
+[WELCOME_OTHERS_LOGIN_BONUS]
+JapaneseMessage = "いよぉぉおおおお！"
+EnglishMessageUSA = false
+KoreanMessage = false
+
+[WELCOME_OTHERS_LOGIN_BONUS_MSG]
+JapaneseMessage = "いよぉぉおおおお！"
+EnglishMessageUSA = false
+KoreanMessage = false
+
+[WELCOME_START]
+JapaneseMessage = "いらっしゃーい！よく来たねぇ。"
+EnglishMessageUSA = false
+KoreanMessage = false
+
+[WELCOME_START_C]
+JapaneseMessage = "ついに、…始まる！"
+EnglishMessageUSA = false
+KoreanMessage = false
+
+[WELCOME_START_CONTINUE]
+JapaneseMessage = "ま、君がそう言うなら。仕方ないね。"
+EnglishMessageUSA = false
+KoreanMessage = false
+
+[WELCOME_START_CONTINUE_2]
+JapaneseMessage = "ま、君がそう言うなら。仕方ないね。"
+EnglishMessageUSA = false
+KoreanMessage = false
+
+[WELCOME_WEEK_DAY_LOGIN_BONUS]
+JapaneseMessage = "ついに、…始まる！"
+EnglishMessageUSA = false
+KoreanMessage = false
+
+[WELCOME_VIP_MONTHLY_LOGIN_BONUS]
+JapaneseMessage = "ログインボーナス！"
+EnglishMessageUSA = "Login bonus!"
+KoreanMessage = false
+
+[WELCOME_VIP_MONTHLY_LOGIN_BONUS_COMPLETE]
+JapaneseMessage = "いよぉぉおおおお！"
+EnglishMessageUSA = false
+KoreanMessage = false
+
+[SEE_YOU_NOR_MES_000]
+JapaneseMessage = """おつかれさまでしたーーー！！！！！
+またやってねーーー！！！！！"""
+EnglishMessageUSA = false
+KoreanMessage = false
+
+[SEE_YOU_NOR_MES_001]
+JapaneseMessage = "おーしまいっ！ありがと！"
+EnglishMessageUSA = false
+KoreanMessage = false
+
+[SEE_YOU_NOR_MES_002]
+JapaneseMessage = """おつかれさまでしたーーー！！！！！
+またやってねーーー！！！！！"""
+EnglishMessageUSA = false
+KoreanMessage = false
+
+[SEE_YOU_NOR_MES_003]
+JapaneseMessage = "おーしまいっ！ありがと！"
+EnglishMessageUSA = false
+KoreanMessage = false
+
+[SEE_YOU_NOR_MES_004]
+JapaneseMessage = """おつかれさまでしたーーー！！！！！
+またやってねーーー！！！！！"""
+EnglishMessageUSA = false
+KoreanMessage = false
+
+[SEE_YOU_NOR_MES_005]
+JapaneseMessage = "おーしまいっ！ありがと！"
+EnglishMessageUSA = false
+KoreanMessage = false
+
+[SEE_YOU_NOR_MES_006]
+JapaneseMessage = """おつかれさまでしたーーー！！！！！
+またやってねーーー！！！！！"""
+EnglishMessageUSA = false
+KoreanMessage = false
+
+[SEE_YOU_NOR_MES_007]
+JapaneseMessage = "おーしまいっ！ありがと！"
+EnglishMessageUSA = false
+KoreanMessage = false
+
+[SEE_YOU_NOR_MES_008]
+JapaneseMessage = """おつかれさまでしたーーー！！！！！
+またやってねーーー！！！！！"""
+EnglishMessageUSA = false
+KoreanMessage = false
+
+[SEE_YOU_NOR_MES_009]
+JapaneseMessage = "おーしまいっ！ありがと！"
+EnglishMessageUSA = false
+KoreanMessage = false
+
+[SEE_YOU_NOR_MES_010]
+JapaneseMessage = """おつかれさまでしたーーー！！！！！
+またやってねーーー！！！！！"""
+EnglishMessageUSA = false
+KoreanMessage = false
+
+[SEE_YOU_NOR_MES_011]
+JapaneseMessage = "おーしまいっ！ありがと！"
+EnglishMessageUSA = false
+KoreanMessage = false
+
+[SEE_YOU_NOR_MES_012]
+JapaneseMessage = """おつかれさまでしたーーー！！！！！
+またやってねーーー！！！！！"""
+EnglishMessageUSA = false
+KoreanMessage = false
+
+[SEE_YOU_NOR_MES_013]
+JapaneseMessage = "おーしまいっ！ありがと！"
+EnglishMessageUSA = false
+KoreanMessage = false
+
+[SEE_YOU_NOR_MES_014]
+JapaneseMessage = """おつかれさまでしたーーー！！！！！
+またやってねーーー！！！！！"""
+EnglishMessageUSA = false
+KoreanMessage = false
+
+[SEE_YOU_NOR_MES_015]
+JapaneseMessage = "おーしまいっ！ありがと！"
+EnglishMessageUSA = false
+KoreanMessage = false
+
+[SEE_YOU_NOR_MES_016]
+JapaneseMessage = "おーしまいっ！ありがと！"
+EnglishMessageUSA = false
+KoreanMessage = false
+
+[WELCOME_NOR_MES_000]
+JapaneseMessage = "いらっしゃーい！よく来たねぇ。"
+EnglishMessageUSA = false
+KoreanMessage = false
+
+[WELCOME_NOR_MES_001]
+JapaneseMessage = "あ～、ラーメン食いてぇ～。"
+EnglishMessageUSA = false
+KoreanMessage = false
+
+[WELCOME_NOR_MES_002]
+JapaneseMessage = "ふふぅ！今日もヨロシクねーぃ！！"
+EnglishMessageUSA = false
+KoreanMessage = false
+
+[WELCOME_NOR_MES_003]
+JapaneseMessage = "いらっしゃーい！よく来たねぇ。"
+EnglishMessageUSA = false
+KoreanMessage = false
+
+[WELCOME_NOR_MES_004]
+JapaneseMessage = "あ～、ラーメン食いてぇ～。"
+EnglishMessageUSA = false
+KoreanMessage = false
+
+[WELCOME_NOR_MES_005]
+JapaneseMessage = "ふふぅ！今日もヨロシクねーぃ！！"
+EnglishMessageUSA = false
+KoreanMessage = false
+
+[WELCOME_NOR_MES_006]
+JapaneseMessage = "いらっしゃーい！よく来たねぇ。"
+EnglishMessageUSA = false
+KoreanMessage = false
+
+[WELCOME_NOR_MES_007]
+JapaneseMessage = "あ～、ラーメン食いてぇ～。"
+EnglishMessageUSA = false
+KoreanMessage = false
+
+[WELCOME_NOR_MES_008]
+JapaneseMessage = "ふふぅ！今日もヨロシクねーぃ！！"
+EnglishMessageUSA = false
+KoreanMessage = false
+
+[WELCOME_NOR_MES_009]
+JapaneseMessage = "いらっしゃーい！よく来たねぇ。"
+EnglishMessageUSA = false
+KoreanMessage = false
+
+[WELCOME_NOR_MES_010]
+JapaneseMessage = "あ～、ラーメン食いてぇ～。"
+EnglishMessageUSA = false
+KoreanMessage = false
+
+[WELCOME_NOR_MES_011]
+JapaneseMessage = "ふふぅ！今日もヨロシクねーぃ！！"
+EnglishMessageUSA = false
+KoreanMessage = false
+
+[WELCOME_NOR_MES_012]
+JapaneseMessage = "いらっしゃーい！よく来たねぇ。"
+EnglishMessageUSA = false
+KoreanMessage = false
+
+[WELCOME_NOR_MES_013]
+JapaneseMessage = "あ～、ラーメン食いてぇ～。"
+EnglishMessageUSA = false
+KoreanMessage = false
+
+[WELCOME_NOR_MES_014]
+JapaneseMessage = "ふふぅ！今日もヨロシクねーぃ！！"
+EnglishMessageUSA = false
+KoreanMessage = false
+
+[CONTINUE_VOICE_000]
+JapaneseMessage = "まだまだやれんじゃないのー？"
+EnglishMessageUSA = false
+KoreanMessage = false
+
+[NAVI_CHARA_CHANGE_VOICE_000]
+JapaneseMessage = "【TANO*C】君も、ボクの眷族にならないか？"
+EnglishMessageUSA = false
+KoreanMessage = false
+
+[MUSIC_SELECT_NEW_MUSIC_00]
+JapaneseMessage = "遊びたい曲を選びましょう。"
+EnglishMessageUSA = false
+KoreanMessage = false
+
+[MUSIC_SELECT_NEW_MUSIC_01]
+JapaneseMessage = "遊びたい曲を選びましょう。"
+EnglishMessageUSA = false
+KoreanMessage = false
+
+[MUSIC_SELECT_NEW_MUSIC_02]
+JapaneseMessage = "遊びたい曲を選びましょう。"
+EnglishMessageUSA = false
+KoreanMessage = false
+
+[MUSIC_SELECT_NEW_MUSIC_03]
+JapaneseMessage = "遊びたい曲を選びましょう。"
+EnglishMessageUSA = false
+KoreanMessage = false
+
+[MUSIC_SELECT_NEW_MUSIC_04]
+JapaneseMessage = "遊びたい曲を選びましょう。"
+EnglishMessageUSA = false
+KoreanMessage = false
+
+[MUSIC_SELECT_NEW_MUSIC_05]
+JapaneseMessage = "遊びたい曲を選びましょう。"
+EnglishMessageUSA = false
+KoreanMessage = false
+
+[MUSIC_SELECT_NEW_MUSIC_06]
+JapaneseMessage = "遊びたい曲を選びましょう。"
+EnglishMessageUSA = false
+KoreanMessage = false
+
+[MUSIC_SELECT_NEW_MUSIC_07]
+JapaneseMessage = "遊びたい曲を選びましょう。"
+EnglishMessageUSA = false
+KoreanMessage = false
+
+[MODE_SELECT_MENU_05]
+JapaneseMessage = "シングルプレ～イイェッヘ～イ♪"
+EnglishMessageUSA = false
+KoreanMessage = false
+
+[BINGO_MISSION_BINGO_01]
+JapaneseMessage = "いよぉぉおおおお！"
+EnglishMessageUSA = false
+KoreanMessage = false
+
+[BINGO_MISSION_BINGO_02]
+JapaneseMessage = "いよぉぉおおおお！"
+EnglishMessageUSA = false
+KoreanMessage = false
+
+[BINGO_MISSION_BINGO_03]
+JapaneseMessage = "いよぉぉおおおお！"
+EnglishMessageUSA = false
+KoreanMessage = false
+
+[BINGO_MISSION_ALLCLEAR_01]
+JapaneseMessage = "あ、あ、あ、あ、あ、あ、あ、…あーースゴイーーー！！！"
+EnglishMessageUSA = false
+KoreanMessage = false
+
+[BINGO_MISSION_ALLCLEAR_02]
+JapaneseMessage = "あ、あ、あ、あ、あ、あ、あ、…あーースゴイーーー！！！"
+EnglishMessageUSA = false
+KoreanMessage = false
+
+[BINGO_MISSION_ALLCLEAR_03]
+JapaneseMessage = "あ、あ、あ、あ、あ、あ、あ、…あーースゴイーーー！！！"
+EnglishMessageUSA = false
+KoreanMessage = false

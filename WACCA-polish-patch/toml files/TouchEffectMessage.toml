@@ -1,0 +1,29 @@
+[TOUCH_EFFECT_NAME_0000]
+JapaneseMessage = "OFF"
+EnglishMessageUSA = false
+KoreanMessage = false
+
+[TOUCH_EFFECT_ACQUISITION_WAY_0000]
+JapaneseMessage = "エフェクトをOFFにします"
+EnglishMessageUSA = "Turn OFF the effect"
+KoreanMessage = false
+
+[TOUCH_EFFECT_NAME_0001]
+JapaneseMessage = "デフォルト"
+EnglishMessageUSA = "Default"
+KoreanMessage = false
+
+[TOUCH_EFFECT_ACQUISITION_WAY_0001]
+JapaneseMessage = "最初から所持"
+EnglishMessageUSA = "Obtained from the start."
+KoreanMessage = false
+
+[TOUCH_EFFECT_NAME_0002]
+JapaneseMessage = "バブル"
+EnglishMessageUSA = "Bubble"
+KoreanMessage = false
+
+[TOUCH_EFFECT_ACQUISITION_WAY_0002]
+JapaneseMessage = "｢WACCA Reverse ゲート｣達成報酬"
+EnglishMessageUSA = "[WACCA Reverse Gate] Reward"
+KoreanMessage = "｢WACCA Reverse 게이트｣ 달성 보수"

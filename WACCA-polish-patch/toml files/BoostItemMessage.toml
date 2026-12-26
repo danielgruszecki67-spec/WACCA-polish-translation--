@@ -1,0 +1,89 @@
+[BOOST_ITEM_NAME_001]
+JapaneseMessage = "ブーストバッジ"
+EnglishMessageUSA = "Boost Badge"
+KoreanMessage = "부스트 배지"
+
+[BOOST_ITEM_MES_001]
+JapaneseMessage = false
+EnglishMessageUSA = false
+KoreanMessage = false
+
+[BOOST_ITEM_NAME_002]
+JapaneseMessage = "ブーストバッジS"
+EnglishMessageUSA = "Boost Badge S"
+KoreanMessage = "부스트 배지 S"
+
+[BOOST_ITEM_MES_002]
+JapaneseMessage = false
+EnglishMessageUSA = false
+KoreanMessage = false
+
+[BOOST_ITEM_NAME_003]
+JapaneseMessage = "スタートダッシュボーナス"
+EnglishMessageUSA = "Start Dash Bonus"
+KoreanMessage = "스타트 대시 보너스"
+
+[BOOST_ITEM_MES_003]
+JapaneseMessage = false
+EnglishMessageUSA = false
+KoreanMessage = false
+
+[BOOST_ITEM_NAME_004]
+JapaneseMessage = "デイリーログインブースト"
+EnglishMessageUSA = "Daily Login Boost"
+KoreanMessage = "데일리 로그인 부스트"
+
+[BOOST_ITEM_MES_004]
+JapaneseMessage = false
+EnglishMessageUSA = false
+KoreanMessage = false
+
+[BOOST_ITEM_NAME_005]
+JapaneseMessage = "デイリーログインブーストVIP"
+EnglishMessageUSA = "Daily Login Boost VIP"
+KoreanMessage = "데일리 로그인 부스트 VIP"
+
+[BOOST_ITEM_MES_005]
+JapaneseMessage = false
+EnglishMessageUSA = false
+KoreanMessage = false
+
+[BOOST_ITEM_NAME_006]
+JapaneseMessage = "VIP"
+EnglishMessageUSA = false
+KoreanMessage = false
+
+[BOOST_ITEM_MES_006]
+JapaneseMessage = false
+EnglishMessageUSA = false
+KoreanMessage = false
+
+[BOOST_ITEM_NAME_007]
+JapaneseMessage = "経験値獲得量ブースト"
+EnglishMessageUSA = "EXP Boost"
+KoreanMessage = "경험치 획득량 부스트"
+
+[BOOST_ITEM_MES_007]
+JapaneseMessage = false
+EnglishMessageUSA = false
+KoreanMessage = false
+
+[BOOST_ITEM_NAME_008]
+JapaneseMessage = "Reverseポイント獲得量ブースト"
+EnglishMessageUSA = "Reverse Point Boost"
+KoreanMessage = "Reverse 포인트 획득량 부스트"
+
+[BOOST_ITEM_MES_008]
+JapaneseMessage = false
+EnglishMessageUSA = false
+KoreanMessage = false
+
+[BOOST_ITEM_NAME_009]
+JapaneseMessage = "ゲートポイント獲得量ブースト"
+EnglishMessageUSA = "Gate Point Boost"
+KoreanMessage = "게이트 포인트 획득량 부스트"
+
+[BOOST_ITEM_MES_009]
+JapaneseMessage = false
+EnglishMessageUSA = false
+KoreanMessage = false
