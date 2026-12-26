@@ -13,7 +13,7 @@ for the font files:
 1. backup your OG font files in "DRIVE LETTER:\your\path\to\WindowsNoEditor\Mercury\Content\UI\Font" if you need to restore
 2. go to your font files
 3. replace the OG font files to polish ready ones (remember to backup your OGs)
-4. apply the font fix
+4. apply the font fix (replace SHINBI.ufont, NotoSansJP-Medium.ufont, FTTC-ARCuheiGBBold.ufont, FTTC-ARNewHeiGBUltra.ufont, FTTK-YDHeadB.ufont, NotoSansKR-Medium.ufont, NotoSansSC-Bold.ufont, NotoSansSC-Medium.ufon with what's inside the font fix folder(BACK UP THE UFONT FILES BEFORE REPLACING))
 
 once the steps above are done:
 1. get WTT ready
